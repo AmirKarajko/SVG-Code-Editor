@@ -23,6 +23,33 @@ namespace SVG_Editor
             InitializeComponent();
         }
 
+        private void MainForm_Load(object sender, EventArgs e)
+        {
+            scintilla.Lexer = Lexer.Xml;
+
+            scintilla.Styles[Style.Xml.Tag].ForeColor = Color.Red;
+            scintilla.Styles[Style.Xml.TagUnknown].ForeColor = Color.Lime;
+            scintilla.Styles[Style.Xml.Attribute].ForeColor = Color.Blue;
+            scintilla.Styles[Style.Xml.AttributeUnknown].ForeColor = Color.Yellow;
+            scintilla.Styles[Style.Xml.Number].ForeColor = Color.Fuchsia;
+            scintilla.Styles[Style.Xml.DoubleString].ForeColor = Color.Purple;
+            scintilla.Styles[Style.Xml.SingleString].ForeColor = Color.Maroon;
+            scintilla.Styles[Style.Xml.Other].ForeColor = Color.Green;
+            scintilla.Styles[Style.Xml.Comment].ForeColor = Color.Green;
+            scintilla.Styles[Style.Xml.Comment].Italic = true;
+            scintilla.Styles[Style.Xml.Entity].ForeColor = Color.Olive;
+            scintilla.Styles[Style.Xml.TagEnd].ForeColor = Color.Purple;
+            scintilla.Styles[Style.Xml.XmlStart].ForeColor = Color.Teal;
+            scintilla.Styles[Style.Xml.XmlEnd].ForeColor = Color.Gray;
+            scintilla.Styles[Style.Xml.Script].ForeColor = Color.FromArgb(-4194304);
+            scintilla.Styles[Style.Xml.Asp].ForeColor = Color.FromArgb(-16728064);
+            scintilla.Styles[Style.Xml.AspAt].ForeColor = Color.FromArgb(-16777024);
+            scintilla.Styles[Style.Xml.CData].ForeColor = Color.FromArgb(-4145152);
+            scintilla.Styles[Style.Xml.Question].ForeColor = Color.FromArgb(-4194112);
+            scintilla.Styles[Style.Xml.Value].ForeColor = Color.FromArgb(-16727872);
+            scintilla.Styles[Style.Xml.XcComment].ForeColor = Color.Silver;
+        }
+
         private void scintilla_TextChanged(object sender, EventArgs e)
         {
             sb = new StringBuilder();

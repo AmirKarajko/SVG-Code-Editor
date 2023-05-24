@@ -175,14 +175,14 @@
             // fillToolStripMenuItem
             // 
             this.fillToolStripMenuItem.Name = "fillToolStripMenuItem";
-            this.fillToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.fillToolStripMenuItem.Size = new System.Drawing.Size(134, 26);
             this.fillToolStripMenuItem.Text = "Fill";
             this.fillToolStripMenuItem.Click += new System.EventHandler(this.fillToolStripMenuItem_Click);
             // 
             // strokeToolStripMenuItem
             // 
             this.strokeToolStripMenuItem.Name = "strokeToolStripMenuItem";
-            this.strokeToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.strokeToolStripMenuItem.Size = new System.Drawing.Size(134, 26);
             this.strokeToolStripMenuItem.Text = "Stroke";
             this.strokeToolStripMenuItem.Click += new System.EventHandler(this.strokeToolStripMenuItem_Click);
             // 
@@ -212,6 +212,7 @@
             this.Name = "MainForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "SVG Editor";
+            this.Load += new System.EventHandler(this.MainForm_Load);
             this.splitContainer1.Panel1.ResumeLayout(false);
             this.splitContainer1.Panel2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).EndInit();
