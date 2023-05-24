@@ -46,6 +46,7 @@
             this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.aboutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.colorDialog = new System.Windows.Forms.ColorDialog();
+            this.addLineToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).BeginInit();
             this.splitContainer1.Panel1.SuspendLayout();
             this.splitContainer1.Panel2.SuspendLayout();
@@ -144,6 +145,7 @@
             // 
             this.addToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.addCircleToolStripMenuItem,
+            this.addLineToolStripMenuItem,
             this.addRectangleToolStripMenuItem});
             this.addToolStripMenuItem.Name = "addToolStripMenuItem";
             this.addToolStripMenuItem.Size = new System.Drawing.Size(51, 24);
@@ -152,14 +154,14 @@
             // addCircleToolStripMenuItem
             // 
             this.addCircleToolStripMenuItem.Name = "addCircleToolStripMenuItem";
-            this.addCircleToolStripMenuItem.Size = new System.Drawing.Size(190, 26);
+            this.addCircleToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
             this.addCircleToolStripMenuItem.Text = "Add Circle";
             this.addCircleToolStripMenuItem.Click += new System.EventHandler(this.addCircleToolStripMenuItem_Click);
             // 
             // addRectangleToolStripMenuItem
             // 
             this.addRectangleToolStripMenuItem.Name = "addRectangleToolStripMenuItem";
-            this.addRectangleToolStripMenuItem.Size = new System.Drawing.Size(190, 26);
+            this.addRectangleToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
             this.addRectangleToolStripMenuItem.Text = "Add Rectangle";
             this.addRectangleToolStripMenuItem.Click += new System.EventHandler(this.addRectangleToolStripMenuItem_Click);
             // 
@@ -200,6 +202,13 @@
             this.aboutToolStripMenuItem.Size = new System.Drawing.Size(133, 26);
             this.aboutToolStripMenuItem.Text = "About";
             this.aboutToolStripMenuItem.Click += new System.EventHandler(this.aboutToolStripMenuItem_Click);
+            // 
+            // addLineToolStripMenuItem
+            // 
+            this.addLineToolStripMenuItem.Name = "addLineToolStripMenuItem";
+            this.addLineToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.addLineToolStripMenuItem.Text = "Add Line";
+            this.addLineToolStripMenuItem.Click += new System.EventHandler(this.addLineToolStripMenuItem_Click);
             // 
             // MainForm
             // 
@@ -244,6 +253,7 @@
         private System.Windows.Forms.ToolStripMenuItem fillToolStripMenuItem;
         private System.Windows.Forms.ColorDialog colorDialog;
         private System.Windows.Forms.ToolStripMenuItem strokeToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addLineToolStripMenuItem;
     }
 }
 
