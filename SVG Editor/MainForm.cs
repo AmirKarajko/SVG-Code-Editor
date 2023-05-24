@@ -12,9 +12,6 @@ namespace SVG_Editor
     public partial class MainForm : Form
     {
         private StringBuilder sb;
-        private float viewBoxSizeX = 512, viewBoxSizeY = 512;
-
-        private int strokeWidth;
 
         private SVGEditorProperties svgEditorProperties;
 
@@ -56,7 +53,7 @@ namespace SVG_Editor
         private void scintilla_TextChanged(object sender, EventArgs e)
         {
             sb = new StringBuilder();
-            sb.Append("<svg viewBox=\"0 0 " + viewBoxSizeX + " " + viewBoxSizeY + "\"");
+            sb.Append("<svg viewBox=\"0 0 " + svgEditorProperties.Viewbox.Width + " " + svgEditorProperties.Viewbox.Height + "\"");
             sb.Append(" xmlns=\"http://www.w3.org/2000/svg\">\n");
 
             chromiumWebBrowser.LoadHtml(sb.ToString() + scintilla.Text + "\n</svg>");
@@ -88,7 +85,7 @@ namespace SVG_Editor
             {
                 if(form.ShowDialog() == DialogResult.OK)
                 {
-                    scintilla.InsertText(scintilla.CurrentPosition, "<circle cx=\"" + form.cx + "\" cy=\"" + form.cy + "\" r=\"" + form.r + "\" fill=\"" + ColorTranslator.ToHtml(svgEditorProperties.FillColor) + "\" stroke=\"" + ColorTranslator.ToHtml(svgEditorProperties.StrokeColor) + "\" stroke-width=\"" + strokeWidth + "\" />\n");
+                    scintilla.InsertText(scintilla.CurrentPosition, "<circle cx=\"" + form.cx + "\" cy=\"" + form.cy + "\" r=\"" + form.r + "\" fill=\"" + ColorTranslator.ToHtml(svgEditorProperties.FillColor) + "\" stroke=\"" + ColorTranslator.ToHtml(svgEditorProperties.StrokeColor) + "\" stroke-width=\"" + svgEditorProperties.StrokeWidth + "\" />\n");
                 }
             }
         }
@@ -110,7 +107,7 @@ namespace SVG_Editor
             {
                 if(form.ShowDialog() == DialogResult.OK)
                 {
-                    scintilla.InsertText(scintilla.CurrentPosition, "<rect x=\"" + form.x + "\" y=\"" + form.y + "\" width=\"" + form.width + "\" height=\"" + form.height + "\" rx=\"" + form.rx + "\" fill=\"" + ColorTranslator.ToHtml(svgEditorProperties.FillColor) + "\" stroke=\"" + ColorTranslator.ToHtml(svgEditorProperties.StrokeColor) + "\" stroke-width=\"" + strokeWidth + "\" />\n");
+                    scintilla.InsertText(scintilla.CurrentPosition, "<rect x=\"" + form.x + "\" y=\"" + form.y + "\" width=\"" + form.width + "\" height=\"" + form.height + "\" rx=\"" + form.rx + "\" fill=\"" + ColorTranslator.ToHtml(svgEditorProperties.FillColor) + "\" stroke=\"" + ColorTranslator.ToHtml(svgEditorProperties.StrokeColor) + "\" stroke-width=\"" + svgEditorProperties.StrokeWidth + "\" />\n");
                 }
             }
         }
@@ -126,14 +123,7 @@ namespace SVG_Editor
 
         private void newToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            using(NewForm form = new NewForm())
-            {
-                if(form.ShowDialog() == DialogResult.OK)
-                {
-                    viewBoxSizeX = form.sizeX;
-                    viewBoxSizeY = form.sizeY;
-                }
-            }
+            scintilla.ClearAll();
         }
     }
 }

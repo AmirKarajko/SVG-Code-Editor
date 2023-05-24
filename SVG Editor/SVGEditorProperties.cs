@@ -54,5 +54,55 @@ namespace SVG_Editor
                 }
             }
         }
+
+        [Category("Stroke")]
+        [Description("Stroke width for SVG objects.")]
+        public double StrokeWidth
+        {
+            get
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    return Properties.Settings.Default.StrokeWidth;
+                }
+                else
+                {
+                    return 1;
+                }
+            }
+            set
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    Properties.Settings.Default.StrokeWidth = value;
+                    Properties.Settings.Default.Save();
+                }
+            }
+        }
+
+        [Category("Document")]
+        [Description("Viewbox for SVG viewport.")]
+        public System.Drawing.Size Viewbox
+        {
+            get
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    return Properties.Settings.Default.Viewbox;
+                }
+                else
+                {
+                    return new System.Drawing.Size(512, 512);
+                }
+            }
+            set
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    Properties.Settings.Default.Viewbox = value;
+                    Properties.Settings.Default.Save();
+                }
+            }
+        }
     }
 }

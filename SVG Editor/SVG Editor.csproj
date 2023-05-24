@@ -81,18 +81,6 @@
     <Compile Include="Forms\AddRectangleForm.Designer.cs">
       <DependentUpon>AddRectangleForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\NewForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Forms\NewForm.Designer.cs">
-      <DependentUpon>NewForm.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Forms\StrokeForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Forms\StrokeForm.Designer.cs">
-      <DependentUpon>StrokeForm.cs</DependentUpon>
-    </Compile>
     <Compile Include="MainForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -110,12 +98,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\AddRectangleForm.resx">
       <DependentUpon>AddRectangleForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\NewForm.resx">
-      <DependentUpon>NewForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\StrokeForm.resx">
-      <DependentUpon>StrokeForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="MainForm.resx">
       <DependentUpon>MainForm.cs</DependentUpon>
