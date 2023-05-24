@@ -90,6 +90,17 @@ namespace SVG_Editor
             }
         }
 
+        private void addLineToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            using(AddLineForm form = new AddLineForm())
+            {
+                if(form.ShowDialog() == DialogResult.OK)
+                {
+                    scintilla.InsertText(scintilla.CurrentPosition, "<line x1=\"" + form.x1 + "\" y1=\"" + form.y1 + "\" x2=\"" + form.x2 + "\" y2=\"" + form.y2 + "\" stroke=\"" + ColorTranslator.ToHtml(stroke) + "\" />");
+                }
+            }
+        }
+
         private void addRectangleToolStripMenuItem_Click(object sender, EventArgs e)
         {
             using(AddRectangleForm form = new AddRectangleForm())
