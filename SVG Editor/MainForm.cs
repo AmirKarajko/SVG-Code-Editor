@@ -1,4 +1,5 @@
 ﻿using CefSharp;
+using ScintillaNET;
 using SVG_Editor.Forms;
 using System;
 using System.Drawing;
@@ -29,6 +30,12 @@ namespace SVG_Editor
             sb.Append(" xmlns=\"http://www.w3.org/2000/svg\">\n");
 
             chromiumWebBrowser.LoadHtml(sb.ToString() + scintilla.Text + "\n</svg>");
+
+
+            var maxLineNumberCharLength = scintilla.Lines.Count.ToString().Length;
+
+            int padding = 2;
+            scintilla.Margins[0].Width = scintilla.TextWidth(Style.LineNumber, new string('9', maxLineNumberCharLength + 1)) + padding;
         }
 
         private void closeToolStripMenuItem_Click(object sender, EventArgs e)
