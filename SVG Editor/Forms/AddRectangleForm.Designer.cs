@@ -39,13 +39,14 @@
             this.rxTextBox = new System.Windows.Forms.TextBox();
             this.label5 = new System.Windows.Forms.Label();
             this.okButton = new System.Windows.Forms.Button();
+            this.cancelButton = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // xTextBox
             // 
-            this.xTextBox.Location = new System.Drawing.Point(14, 28);
+            this.xTextBox.Location = new System.Drawing.Point(11, 28);
             this.xTextBox.Name = "xTextBox";
-            this.xTextBox.Size = new System.Drawing.Size(145, 22);
+            this.xTextBox.Size = new System.Drawing.Size(308, 22);
             this.xTextBox.TabIndex = 0;
             this.xTextBox.Text = "0";
             // 
@@ -70,7 +71,7 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(167, 9);
+            this.label3.Location = new System.Drawing.Point(12, 97);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(44, 16);
             this.label3.TabIndex = 3;
@@ -79,7 +80,7 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(162, 53);
+            this.label4.Location = new System.Drawing.Point(12, 141);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(49, 16);
             this.label4.TabIndex = 4;
@@ -89,38 +90,38 @@
             // 
             this.yTextBox.Location = new System.Drawing.Point(11, 72);
             this.yTextBox.Name = "yTextBox";
-            this.yTextBox.Size = new System.Drawing.Size(148, 22);
+            this.yTextBox.Size = new System.Drawing.Size(308, 22);
             this.yTextBox.TabIndex = 5;
             this.yTextBox.Text = "0";
             // 
             // widthTextBox
             // 
-            this.widthTextBox.Location = new System.Drawing.Point(165, 28);
+            this.widthTextBox.Location = new System.Drawing.Point(15, 116);
             this.widthTextBox.Name = "widthTextBox";
-            this.widthTextBox.Size = new System.Drawing.Size(154, 22);
+            this.widthTextBox.Size = new System.Drawing.Size(304, 22);
             this.widthTextBox.TabIndex = 6;
             this.widthTextBox.Text = "0";
             // 
             // heightTextBox
             // 
-            this.heightTextBox.Location = new System.Drawing.Point(165, 72);
+            this.heightTextBox.Location = new System.Drawing.Point(15, 160);
             this.heightTextBox.Name = "heightTextBox";
-            this.heightTextBox.Size = new System.Drawing.Size(154, 22);
+            this.heightTextBox.Size = new System.Drawing.Size(304, 22);
             this.heightTextBox.TabIndex = 7;
             this.heightTextBox.Text = "0";
             // 
             // rxTextBox
             // 
-            this.rxTextBox.Location = new System.Drawing.Point(11, 116);
+            this.rxTextBox.Location = new System.Drawing.Point(15, 204);
             this.rxTextBox.Name = "rxTextBox";
-            this.rxTextBox.Size = new System.Drawing.Size(308, 22);
+            this.rxTextBox.Size = new System.Drawing.Size(304, 22);
             this.rxTextBox.TabIndex = 9;
             this.rxTextBox.Text = "0";
             // 
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(11, 97);
+            this.label5.Location = new System.Drawing.Point(12, 185);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(28, 16);
             this.label5.TabIndex = 8;
@@ -129,19 +130,30 @@
             // okButton
             // 
             this.okButton.DialogResult = System.Windows.Forms.DialogResult.OK;
-            this.okButton.Location = new System.Drawing.Point(11, 144);
+            this.okButton.Location = new System.Drawing.Point(13, 232);
             this.okButton.Name = "okButton";
-            this.okButton.Size = new System.Drawing.Size(308, 40);
+            this.okButton.Size = new System.Drawing.Size(150, 36);
             this.okButton.TabIndex = 10;
             this.okButton.Text = "OK";
             this.okButton.UseVisualStyleBackColor = true;
             this.okButton.Click += new System.EventHandler(this.okButton_Click);
             // 
+            // cancelButton
+            // 
+            this.cancelButton.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+            this.cancelButton.Location = new System.Drawing.Point(169, 232);
+            this.cancelButton.Name = "cancelButton";
+            this.cancelButton.Size = new System.Drawing.Size(150, 36);
+            this.cancelButton.TabIndex = 11;
+            this.cancelButton.Text = "Cancel";
+            this.cancelButton.UseVisualStyleBackColor = true;
+            // 
             // AddRectangleForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(332, 203);
+            this.ClientSize = new System.Drawing.Size(332, 278);
+            this.Controls.Add(this.cancelButton);
             this.Controls.Add(this.okButton);
             this.Controls.Add(this.rxTextBox);
             this.Controls.Add(this.label5);
@@ -177,5 +189,6 @@
         private System.Windows.Forms.TextBox rxTextBox;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Button okButton;
+        private System.Windows.Forms.Button cancelButton;
     }
 }
