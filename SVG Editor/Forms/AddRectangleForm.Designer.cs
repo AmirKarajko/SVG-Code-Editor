@@ -169,6 +169,7 @@
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "AddRectangleForm";
+            this.ShowIcon = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Add Rectangle";
             this.ResumeLayout(false);
