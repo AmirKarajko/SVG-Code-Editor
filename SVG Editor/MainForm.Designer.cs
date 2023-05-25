@@ -102,7 +102,7 @@
             // 
             this.splitContainer2.Panel2.Controls.Add(this.propertyGrid);
             this.splitContainer2.Size = new System.Drawing.Size(700, 662);
-            this.splitContainer2.SplitterDistance = 340;
+            this.splitContainer2.SplitterDistance = 220;
             this.splitContainer2.SplitterWidth = 5;
             this.splitContainer2.TabIndex = 1;
             // 
@@ -113,7 +113,7 @@
             this.chromiumWebBrowser.Location = new System.Drawing.Point(0, 0);
             this.chromiumWebBrowser.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.chromiumWebBrowser.Name = "chromiumWebBrowser";
-            this.chromiumWebBrowser.Size = new System.Drawing.Size(340, 662);
+            this.chromiumWebBrowser.Size = new System.Drawing.Size(220, 662);
             this.chromiumWebBrowser.TabIndex = 0;
             // 
             // propertyGrid
@@ -122,7 +122,7 @@
             this.propertyGrid.Location = new System.Drawing.Point(0, 0);
             this.propertyGrid.Margin = new System.Windows.Forms.Padding(4);
             this.propertyGrid.Name = "propertyGrid";
-            this.propertyGrid.Size = new System.Drawing.Size(355, 662);
+            this.propertyGrid.Size = new System.Drawing.Size(475, 662);
             this.propertyGrid.TabIndex = 0;
             // 
             // menuStrip
