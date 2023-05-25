@@ -82,5 +82,149 @@ namespace SVG_Editor.Properties {
                 this["ViewBoxHeight"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal CircleCX {
+            get {
+                return ((decimal)(this["CircleCX"]));
+            }
+            set {
+                this["CircleCX"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal CircleCY {
+            get {
+                return ((decimal)(this["CircleCY"]));
+            }
+            set {
+                this["CircleCY"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal CircleR {
+            get {
+                return ((decimal)(this["CircleR"]));
+            }
+            set {
+                this["CircleR"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal LineX1 {
+            get {
+                return ((decimal)(this["LineX1"]));
+            }
+            set {
+                this["LineX1"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal LineX2 {
+            get {
+                return ((decimal)(this["LineX2"]));
+            }
+            set {
+                this["LineX2"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal LineY1 {
+            get {
+                return ((decimal)(this["LineY1"]));
+            }
+            set {
+                this["LineY1"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal LineY2 {
+            get {
+                return ((decimal)(this["LineY2"]));
+            }
+            set {
+                this["LineY2"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal RectangleX {
+            get {
+                return ((decimal)(this["RectangleX"]));
+            }
+            set {
+                this["RectangleX"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal RectangleY {
+            get {
+                return ((decimal)(this["RectangleY"]));
+            }
+            set {
+                this["RectangleY"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal RectangleWidth {
+            get {
+                return ((decimal)(this["RectangleWidth"]));
+            }
+            set {
+                this["RectangleWidth"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal RectangleHeight {
+            get {
+                return ((decimal)(this["RectangleHeight"]));
+            }
+            set {
+                this["RectangleHeight"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal RectangleRX {
+            get {
+                return ((decimal)(this["RectangleRX"]));
+            }
+            set {
+                this["RectangleRX"] = value;
+            }
+        }
     }
 }
