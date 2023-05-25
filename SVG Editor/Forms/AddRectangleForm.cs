@@ -7,6 +7,11 @@ namespace SVG_Editor
     {
         public float x, y, width, height, rx;
 
+        private void cancelButton_Click(object sender, EventArgs e)
+        {
+            Close();
+        }
+
         private void okButton_Click(object sender, EventArgs e)
         {
             x = float.Parse(xTextBox.Text);
