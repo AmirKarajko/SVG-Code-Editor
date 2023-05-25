@@ -7,11 +7,6 @@ namespace SVG_Editor.Forms
     {
         public float x1, x2, y1, y2;
 
-        private void cancelButton_Click(object sender, EventArgs e)
-        {
-            Close();
-        }
-
         public AddLineForm()
         {
             InitializeComponent();
