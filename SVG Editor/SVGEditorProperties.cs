@@ -81,25 +81,50 @@ namespace SVG_Editor
         }
 
         [Category("Document")]
-        [Description("Viewbox for SVG viewport.")]
-        public System.Drawing.Size Viewbox
+        [Description("ViewBox width for SVG viewport.")]
+        public double ViewBoxWidth
         {
             get
             {
                 if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
                 {
-                    return Properties.Settings.Default.Viewbox;
+                    return Properties.Settings.Default.ViewBoxWidth;
                 }
                 else
                 {
-                    return new System.Drawing.Size(512, 512);
+                    return 512;
                 }
             }
             set
             {
                 if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
                 {
-                    Properties.Settings.Default.Viewbox = value;
+                    Properties.Settings.Default.ViewBoxWidth = value;
+                    Properties.Settings.Default.Save();
+                }
+            }
+        }
+
+        [Category("Document")]
+        [Description("ViewBox height for SVG viewport.")]
+        public double ViewBoxHeight
+        {
+            get
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    return Properties.Settings.Default.ViewBoxHeight;
+                }
+                else
+                {
+                    return 512;
+                }
+            }
+            set
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    Properties.Settings.Default.ViewBoxHeight = value;
                     Properties.Settings.Default.Save();
                 }
             }

@@ -61,13 +61,25 @@ namespace SVG_Editor.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("512, 512")]
-        public global::System.Drawing.Size Viewbox {
+        [global::System.Configuration.DefaultSettingValueAttribute("512")]
+        public double ViewBoxWidth {
             get {
-                return ((global::System.Drawing.Size)(this["Viewbox"]));
+                return ((double)(this["ViewBoxWidth"]));
             }
             set {
-                this["Viewbox"] = value;
+                this["ViewBoxWidth"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("512")]
+        public double ViewBoxHeight {
+            get {
+                return ((double)(this["ViewBoxHeight"]));
+            }
+            set {
+                this["ViewBoxHeight"] = value;
             }
         }
     }

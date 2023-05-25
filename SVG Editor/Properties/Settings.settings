@@ -11,8 +11,11 @@
     <Setting Name="StrokeWidth" Type="System.Double" Scope="User">
       <Value Profile="(Default)">1</Value>
     </Setting>
-    <Setting Name="Viewbox" Type="System.Drawing.Size" Scope="User">
-      <Value Profile="(Default)">512, 512</Value>
+    <Setting Name="ViewBoxWidth" Type="System.Double" Scope="User">
+      <Value Profile="(Default)">512</Value>
+    </Setting>
+    <Setting Name="ViewBoxHeight" Type="System.Double" Scope="User">
+      <Value Profile="(Default)">512</Value>
     </Setting>
   </Settings>
 </SettingsFile>

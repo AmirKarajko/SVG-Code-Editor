@@ -53,7 +53,7 @@ namespace SVG_Editor
         private void scintilla_TextChanged(object sender, EventArgs e)
         {
             sb = new StringBuilder();
-            sb.Append("<svg viewBox=\"0 0 " + svgEditorProperties.Viewbox.Width + " " + svgEditorProperties.Viewbox.Height + "\"");
+            sb.Append("<svg viewBox=\"0 0 " + svgEditorProperties.ViewBoxWidth + " " + svgEditorProperties.ViewBoxHeight + "\"");
             sb.Append(" xmlns=\"http://www.w3.org/2000/svg\">\n");
 
             chromiumWebBrowser.LoadHtml(sb.ToString() + scintilla.Text + "\n</svg>");
