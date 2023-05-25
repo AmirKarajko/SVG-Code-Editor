@@ -85,7 +85,7 @@ namespace SVG_Editor
             {
                 if(form.ShowDialog() == DialogResult.OK)
                 {
-                    scintilla.InsertText(scintilla.CurrentPosition, "<circle cx=\"" + form.cx + "\" cy=\"" + form.cy + "\" r=\"" + form.r + "\" fill=\"" + ColorTranslator.ToHtml(svgEditorProperties.FillColor) + "\" stroke=\"" + ColorTranslator.ToHtml(svgEditorProperties.StrokeColor) + "\" stroke-width=\"" + svgEditorProperties.StrokeWidth + "\" />\n");
+                    scintilla.InsertText(scintilla.CurrentPosition, "<circle cx=\"" + Properties.Settings.Default.CircleCX + "\" cy=\"" + Properties.Settings.Default.CircleCY + "\" r=\"" + Properties.Settings.Default.CircleR + "\" fill=\"" + ColorTranslator.ToHtml(svgEditorProperties.FillColor) + "\" stroke=\"" + ColorTranslator.ToHtml(svgEditorProperties.StrokeColor) + "\" stroke-width=\"" + svgEditorProperties.StrokeWidth + "\" />\n");
                 }
             }
         }
@@ -96,7 +96,7 @@ namespace SVG_Editor
             {
                 if(form.ShowDialog() == DialogResult.OK)
                 {
-                    scintilla.InsertText(scintilla.CurrentPosition, "<line x1=\"" + form.x1 + "\" y1=\"" + form.y1 + "\" x2=\"" + form.x2 + "\" y2=\"" + form.y2 + "\" stroke=\"" + ColorTranslator.ToHtml(svgEditorProperties.StrokeColor) + "\" />");
+                    scintilla.InsertText(scintilla.CurrentPosition, "<line x1=\"" + Properties.Settings.Default.LineX1 + "\" y1=\"" + Properties.Settings.Default.LineY1 + "\" x2=\"" + Properties.Settings.Default.LineX2 + "\" y2=\"" + Properties.Settings.Default.LineY2 + "\" stroke=\"" + ColorTranslator.ToHtml(svgEditorProperties.StrokeColor) + "\" />");
                 }
             }
         }
@@ -107,7 +107,7 @@ namespace SVG_Editor
             {
                 if(form.ShowDialog() == DialogResult.OK)
                 {
-                    scintilla.InsertText(scintilla.CurrentPosition, "<rect x=\"" + form.x + "\" y=\"" + form.y + "\" width=\"" + form.width + "\" height=\"" + form.height + "\" rx=\"" + form.rx + "\" fill=\"" + ColorTranslator.ToHtml(svgEditorProperties.FillColor) + "\" stroke=\"" + ColorTranslator.ToHtml(svgEditorProperties.StrokeColor) + "\" stroke-width=\"" + svgEditorProperties.StrokeWidth + "\" />\n");
+                    scintilla.InsertText(scintilla.CurrentPosition, "<rect x=\"" + Properties.Settings.Default.RectangleX + "\" y=\"" + Properties.Settings.Default.RectangleY + "\" width=\"" + Properties.Settings.Default.RectangleWidth + "\" height=\"" + Properties.Settings.Default.RectangleHeight + "\" rx=\"" + Properties.Settings.Default.RectangleRX + "\" fill=\"" + ColorTranslator.ToHtml(svgEditorProperties.FillColor) + "\" stroke=\"" + ColorTranslator.ToHtml(svgEditorProperties.StrokeColor) + "\" stroke-width=\"" + svgEditorProperties.StrokeWidth + "\" />\n");
                 }
             }
         }
