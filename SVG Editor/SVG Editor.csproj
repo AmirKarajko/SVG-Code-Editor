@@ -99,6 +99,12 @@
     <Compile Include="Forms\AddRectangleForm.Designer.cs">
       <DependentUpon>AddRectangleForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\AddTextForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AddTextForm.Designer.cs">
+      <DependentUpon>AddTextForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="MainForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -116,6 +122,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\AddRectangleForm.resx">
       <DependentUpon>AddRectangleForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AddTextForm.resx">
+      <DependentUpon>AddTextForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="MainForm.resx">
       <DependentUpon>MainForm.cs</DependentUpon>
