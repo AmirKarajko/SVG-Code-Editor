@@ -3,6 +3,7 @@ using ScintillaNET;
 using SVG_Editor.Forms;
 using System;
 using System.Drawing;
+using System.Globalization;
 using System.IO;
 using System.Text;
 using System.Windows.Forms;
@@ -15,12 +16,27 @@ namespace SVG_Editor
 
         private SVGEditorProperties svgEditorProperties;
 
+
+        private AddCircleForm addCircleForm;
+        private AddLineForm addLineForm;
+        private AddRectangleForm addRectangleForm;
+
+
         public MainForm()
         {
             InitializeComponent();
 
+            addCircleForm = new AddCircleForm(this);
+            addLineForm = new AddLineForm(this);
+            addRectangleForm = new AddRectangleForm(this);
+
             svgEditorProperties = new SVGEditorProperties();
             propertyGrid.SelectedObject = svgEditorProperties;
+        }
+
+        private void MainForm_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            e.Cancel = false;
         }
 
         private void MainForm_Load(object sender, EventArgs e)
@@ -81,35 +97,95 @@ namespace SVG_Editor
 
         private void addCircleToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            using(AddCircleForm form = new AddCircleForm())
+            if(addCircleForm.Visible)
             {
-                if(form.ShowDialog() == DialogResult.OK)
-                {
-                    scintilla.InsertText(scintilla.CurrentPosition, "<circle cx=\"" + Properties.Settings.Default.CircleCX + "\" cy=\"" + Properties.Settings.Default.CircleCY + "\" r=\"" + Properties.Settings.Default.CircleR + "\" fill=\"" + ColorTranslator.ToHtml(svgEditorProperties.FillColor) + "\" stroke=\"" + ColorTranslator.ToHtml(svgEditorProperties.StrokeColor) + "\" stroke-width=\"" + svgEditorProperties.StrokeWidth + "\" />\n");
-                }
+                addCircleForm.Focus();
             }
+            else
+            {
+                addCircleForm.Show(this);
+            }
+        }
+
+        public void AddCircle()
+        {
+            NumberFormatInfo numberFormatInfo = new NumberFormatInfo()
+            {
+                NumberDecimalSeparator = "."
+            };
+
+            string cx = Properties.Settings.Default.CircleCX.ToString(numberFormatInfo);
+            string cy = Properties.Settings.Default.CircleCY.ToString(numberFormatInfo);
+            string r = Properties.Settings.Default.CircleR.ToString(numberFormatInfo);
+
+            string fillColor = ColorTranslator.ToHtml(svgEditorProperties.FillColor);
+            string strokeColor = ColorTranslator.ToHtml(svgEditorProperties.StrokeColor);
+
+            string strokeWidth = Properties.Settings.Default.StrokeWidth.ToString(numberFormatInfo);
+
+            scintilla.InsertText(scintilla.CurrentPosition, $"<circle cx=\"{cx}\" cy=\"{cy}\" r=\"{r}\" fill=\"{fillColor}\" stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" />{Environment.NewLine}");
         }
 
         private void addLineToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            using(AddLineForm form = new AddLineForm())
+            if (addLineForm.Visible)
             {
-                if(form.ShowDialog() == DialogResult.OK)
-                {
-                    scintilla.InsertText(scintilla.CurrentPosition, "<line x1=\"" + Properties.Settings.Default.LineX1 + "\" y1=\"" + Properties.Settings.Default.LineY1 + "\" x2=\"" + Properties.Settings.Default.LineX2 + "\" y2=\"" + Properties.Settings.Default.LineY2 + "\" stroke=\"" + ColorTranslator.ToHtml(svgEditorProperties.StrokeColor) + "\" />");
-                }
+                addLineForm.Focus();
             }
+            else
+            {
+                addLineForm.Show(this);
+            }
+        }
+
+        public void AddLine()
+        {
+            NumberFormatInfo numberFormatInfo = new NumberFormatInfo()
+            {
+                NumberDecimalSeparator = "."
+            };
+
+            string x1 = Properties.Settings.Default.LineX1.ToString(numberFormatInfo);
+            string y1 = Properties.Settings.Default.LineY1.ToString(numberFormatInfo);
+            string x2 = Properties.Settings.Default.LineX2.ToString(numberFormatInfo);
+            string y2 = Properties.Settings.Default.LineY2.ToString(numberFormatInfo);
+
+            string strokeColor = ColorTranslator.ToHtml(svgEditorProperties.StrokeColor);
+
+            scintilla.InsertText(scintilla.CurrentPosition, $"<line x1=\"{x1}\" y1=\"{y1}\" x2=\"{x2}\" y2=\"{y2}\" stroke=\"{strokeColor}\" />{Environment.NewLine}");
         }
 
         private void addRectangleToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            using(AddRectangleForm form = new AddRectangleForm())
+            if (addRectangleForm.Visible)
             {
-                if(form.ShowDialog() == DialogResult.OK)
-                {
-                    scintilla.InsertText(scintilla.CurrentPosition, "<rect x=\"" + Properties.Settings.Default.RectangleX + "\" y=\"" + Properties.Settings.Default.RectangleY + "\" width=\"" + Properties.Settings.Default.RectangleWidth + "\" height=\"" + Properties.Settings.Default.RectangleHeight + "\" rx=\"" + Properties.Settings.Default.RectangleRX + "\" fill=\"" + ColorTranslator.ToHtml(svgEditorProperties.FillColor) + "\" stroke=\"" + ColorTranslator.ToHtml(svgEditorProperties.StrokeColor) + "\" stroke-width=\"" + svgEditorProperties.StrokeWidth + "\" />\n");
-                }
+                addRectangleForm.Focus();
             }
+            else
+            {
+                addRectangleForm.Show(this);
+            }
+        }
+
+        public void AddRectangle()
+        {
+            NumberFormatInfo numberFormatInfo = new NumberFormatInfo()
+            {
+                NumberDecimalSeparator = "."
+            };
+
+            string x = Properties.Settings.Default.RectangleX.ToString(numberFormatInfo);
+            string y = Properties.Settings.Default.RectangleY.ToString(numberFormatInfo);
+            string width = Properties.Settings.Default.RectangleWidth.ToString(numberFormatInfo);
+            string height = Properties.Settings.Default.RectangleHeight.ToString(numberFormatInfo);
+            string rx = Properties.Settings.Default.RectangleRX.ToString(numberFormatInfo);
+
+            string fillColor = ColorTranslator.ToHtml(svgEditorProperties.FillColor);
+            string strokeColor = ColorTranslator.ToHtml(svgEditorProperties.StrokeColor);
+
+            string strokeWidth = Properties.Settings.Default.StrokeWidth.ToString(numberFormatInfo);
+
+            scintilla.InsertText(scintilla.CurrentPosition, $"<rect x=\"{x}\" y=\"{y}\" width=\"{width}\" height=\"{height}\" rx=\"{rx}\" fill=\"{fillColor}\" stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" />{Environment.NewLine}");
         }
 
         private void saveToolStripMenuItem_Click(object sender, EventArgs e)

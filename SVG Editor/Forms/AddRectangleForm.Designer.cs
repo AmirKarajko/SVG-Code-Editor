@@ -33,8 +33,8 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
-            this.okButton = new System.Windows.Forms.Button();
-            this.cancelButton = new System.Windows.Forms.Button();
+            this.addButton = new System.Windows.Forms.Button();
+            this.closeButton = new System.Windows.Forms.Button();
             this.xNumericUpDown = new System.Windows.Forms.NumericUpDown();
             this.yNumericUpDown = new System.Windows.Forms.NumericUpDown();
             this.widthNumericUpDown = new System.Windows.Forms.NumericUpDown();
@@ -52,73 +52,73 @@
             this.label1.AutoSize = true;
             this.label1.Location = new System.Drawing.Point(12, 9);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(80, 16);
+            this.label1.Size = new System.Drawing.Size(152, 16);
             this.label1.TabIndex = 1;
-            this.label1.Text = "RectangleX:";
+            this.label1.Text = "x: x coordinate of the rect";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
             this.label2.Location = new System.Drawing.Point(12, 53);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(81, 16);
+            this.label2.Size = new System.Drawing.Size(154, 16);
             this.label2.TabIndex = 2;
-            this.label2.Text = "RectangleY:";
+            this.label2.Text = "y: y coordinate of the rect";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
             this.label3.Location = new System.Drawing.Point(12, 97);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(106, 16);
+            this.label3.Size = new System.Drawing.Size(133, 16);
             this.label3.TabIndex = 3;
-            this.label3.Text = "RectangleWidth:";
+            this.label3.Text = "width: width of the rect";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
             this.label4.Location = new System.Drawing.Point(12, 141);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(111, 16);
+            this.label4.Size = new System.Drawing.Size(145, 16);
             this.label4.TabIndex = 4;
-            this.label4.Text = "RectangleHeight:";
+            this.label4.Text = "height: height of the rect";
             // 
             // label5
             // 
             this.label5.AutoSize = true;
             this.label5.Location = new System.Drawing.Point(12, 185);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(90, 16);
+            this.label5.Size = new System.Drawing.Size(221, 16);
             this.label5.TabIndex = 8;
-            this.label5.Text = "RectangleRX:";
+            this.label5.Text = "rx: horizontal corner radius of the rect";
             // 
-            // okButton
+            // addButton
             // 
-            this.okButton.DialogResult = System.Windows.Forms.DialogResult.OK;
-            this.okButton.Location = new System.Drawing.Point(12, 232);
-            this.okButton.Name = "okButton";
-            this.okButton.Size = new System.Drawing.Size(150, 36);
-            this.okButton.TabIndex = 10;
-            this.okButton.Text = "OK";
-            this.okButton.UseVisualStyleBackColor = true;
-            this.okButton.Click += new System.EventHandler(this.okButton_Click);
+            this.addButton.DialogResult = System.Windows.Forms.DialogResult.OK;
+            this.addButton.Location = new System.Drawing.Point(12, 232);
+            this.addButton.Name = "addButton";
+            this.addButton.Size = new System.Drawing.Size(120, 28);
+            this.addButton.TabIndex = 10;
+            this.addButton.Text = "Add Rectangle";
+            this.addButton.UseVisualStyleBackColor = true;
+            this.addButton.Click += new System.EventHandler(this.addButton_Click);
             // 
-            // cancelButton
+            // closeButton
             // 
-            this.cancelButton.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.cancelButton.Location = new System.Drawing.Point(170, 232);
-            this.cancelButton.Name = "cancelButton";
-            this.cancelButton.Size = new System.Drawing.Size(150, 36);
-            this.cancelButton.TabIndex = 11;
-            this.cancelButton.Text = "Cancel";
-            this.cancelButton.UseVisualStyleBackColor = true;
+            this.closeButton.Location = new System.Drawing.Point(138, 232);
+            this.closeButton.Name = "closeButton";
+            this.closeButton.Size = new System.Drawing.Size(100, 28);
+            this.closeButton.TabIndex = 11;
+            this.closeButton.Text = "Close";
+            this.closeButton.UseVisualStyleBackColor = true;
+            this.closeButton.Click += new System.EventHandler(this.closeButton_Click);
             // 
             // xNumericUpDown
             // 
             this.xNumericUpDown.DecimalPlaces = 6;
             this.xNumericUpDown.Location = new System.Drawing.Point(12, 28);
             this.xNumericUpDown.Name = "xNumericUpDown";
-            this.xNumericUpDown.Size = new System.Drawing.Size(308, 22);
+            this.xNumericUpDown.Size = new System.Drawing.Size(355, 22);
             this.xNumericUpDown.TabIndex = 12;
             this.xNumericUpDown.ValueChanged += new System.EventHandler(this.xNumericUpDown_ValueChanged);
             // 
@@ -127,7 +127,7 @@
             this.yNumericUpDown.DecimalPlaces = 6;
             this.yNumericUpDown.Location = new System.Drawing.Point(12, 72);
             this.yNumericUpDown.Name = "yNumericUpDown";
-            this.yNumericUpDown.Size = new System.Drawing.Size(308, 22);
+            this.yNumericUpDown.Size = new System.Drawing.Size(355, 22);
             this.yNumericUpDown.TabIndex = 13;
             this.yNumericUpDown.ValueChanged += new System.EventHandler(this.yNumericUpDown_ValueChanged);
             // 
@@ -136,7 +136,7 @@
             this.widthNumericUpDown.DecimalPlaces = 6;
             this.widthNumericUpDown.Location = new System.Drawing.Point(12, 116);
             this.widthNumericUpDown.Name = "widthNumericUpDown";
-            this.widthNumericUpDown.Size = new System.Drawing.Size(308, 22);
+            this.widthNumericUpDown.Size = new System.Drawing.Size(355, 22);
             this.widthNumericUpDown.TabIndex = 14;
             this.widthNumericUpDown.ValueChanged += new System.EventHandler(this.widthNumericUpDown_ValueChanged);
             // 
@@ -145,7 +145,7 @@
             this.heightNumericUpDown.DecimalPlaces = 6;
             this.heightNumericUpDown.Location = new System.Drawing.Point(12, 160);
             this.heightNumericUpDown.Name = "heightNumericUpDown";
-            this.heightNumericUpDown.Size = new System.Drawing.Size(308, 22);
+            this.heightNumericUpDown.Size = new System.Drawing.Size(355, 22);
             this.heightNumericUpDown.TabIndex = 15;
             this.heightNumericUpDown.ValueChanged += new System.EventHandler(this.heightNumericUpDown_ValueChanged);
             // 
@@ -153,7 +153,7 @@
             // 
             this.rxNumericUpDown.Location = new System.Drawing.Point(12, 204);
             this.rxNumericUpDown.Name = "rxNumericUpDown";
-            this.rxNumericUpDown.Size = new System.Drawing.Size(308, 22);
+            this.rxNumericUpDown.Size = new System.Drawing.Size(355, 22);
             this.rxNumericUpDown.TabIndex = 16;
             this.rxNumericUpDown.ValueChanged += new System.EventHandler(this.rxNumericUpDown_ValueChanged);
             // 
@@ -161,14 +161,14 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(332, 278);
+            this.ClientSize = new System.Drawing.Size(379, 278);
             this.Controls.Add(this.rxNumericUpDown);
             this.Controls.Add(this.heightNumericUpDown);
             this.Controls.Add(this.widthNumericUpDown);
             this.Controls.Add(this.yNumericUpDown);
             this.Controls.Add(this.xNumericUpDown);
-            this.Controls.Add(this.cancelButton);
-            this.Controls.Add(this.okButton);
+            this.Controls.Add(this.closeButton);
+            this.Controls.Add(this.addButton);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
@@ -181,6 +181,7 @@
             this.ShowIcon = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Add Rectangle";
+            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.AddRectangleForm_FormClosing);
             this.Load += new System.EventHandler(this.AddRectangleForm_Load);
             ((System.ComponentModel.ISupportInitialize)(this.xNumericUpDown)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.yNumericUpDown)).EndInit();
@@ -198,8 +199,8 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.Button okButton;
-        private System.Windows.Forms.Button cancelButton;
+        private System.Windows.Forms.Button addButton;
+        private System.Windows.Forms.Button closeButton;
         private System.Windows.Forms.NumericUpDown xNumericUpDown;
         private System.Windows.Forms.NumericUpDown yNumericUpDown;
         private System.Windows.Forms.NumericUpDown widthNumericUpDown;

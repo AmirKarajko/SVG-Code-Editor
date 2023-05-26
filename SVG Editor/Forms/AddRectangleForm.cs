@@ -5,9 +5,25 @@ namespace SVG_Editor
 {
     public partial class AddRectangleForm : Form
     {
+        private MainForm mainForm;
+
         public AddRectangleForm()
         {
             InitializeComponent();
+
+            xNumericUpDown.Minimum = yNumericUpDown.Minimum = widthNumericUpDown.Minimum = heightNumericUpDown.Minimum = rxNumericUpDown.Minimum = decimal.MinValue;
+            xNumericUpDown.Maximum = yNumericUpDown.Maximum = widthNumericUpDown.Maximum = heightNumericUpDown.Maximum = rxNumericUpDown.Maximum = decimal.MaxValue;
+        }
+
+        public AddRectangleForm(MainForm mainForm) : this()
+        {
+            this.mainForm = mainForm;
+        }
+
+        private void AddRectangleForm_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            e.Cancel = true;
+            Hide();
         }
 
         private void AddRectangleForm_Load(object sender, EventArgs e)
@@ -18,8 +34,6 @@ namespace SVG_Editor
             heightNumericUpDown.Value = Properties.Settings.Default.RectangleHeight;
             rxNumericUpDown.Value = Properties.Settings.Default.RectangleX;
         }
-
-        private void okButton_Click(object sender, EventArgs e) { }
 
         private void xNumericUpDown_ValueChanged(object sender, EventArgs e)
         {
@@ -49,6 +63,16 @@ namespace SVG_Editor
         {
             Properties.Settings.Default.RectangleRX = rxNumericUpDown.Value;
             Properties.Settings.Default.Save();
+        }
+
+        private void addButton_Click(object sender, EventArgs e)
+        {
+            mainForm.AddRectangle();
+        }
+
+        private void closeButton_Click(object sender, EventArgs e)
+        {
+            Close();
         }
     }
 }
