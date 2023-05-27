@@ -20,6 +20,7 @@ namespace SVG_Editor
         private AddCircleForm addCircleForm;
         private AddLineForm addLineForm;
         private AddRectangleForm addRectangleForm;
+        private AddTextForm addTextForm;
 
 
         public MainForm()
@@ -29,6 +30,7 @@ namespace SVG_Editor
             addCircleForm = new AddCircleForm(this);
             addLineForm = new AddLineForm(this);
             addRectangleForm = new AddRectangleForm(this);
+            addTextForm = new AddTextForm(this);
 
             svgEditorProperties = new SVGEditorProperties();
             propertyGrid.SelectedObject = svgEditorProperties;
@@ -186,6 +188,34 @@ namespace SVG_Editor
             string strokeWidth = Properties.Settings.Default.StrokeWidth.ToString(numberFormatInfo);
 
             scintilla.InsertText(scintilla.CurrentPosition, $"<rect x=\"{x}\" y=\"{y}\" width=\"{width}\" height=\"{height}\" rx=\"{rx}\" fill=\"{fillColor}\" stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" />{Environment.NewLine}");
+        }
+
+        private void addTextToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            if (addTextForm.Visible)
+            {
+                addTextForm.Focus();
+            }
+            else
+            {
+                addTextForm.Show(this);
+            }
+        }
+
+        public void AddText()
+        {
+            NumberFormatInfo numberFormatInfo = new NumberFormatInfo()
+            {
+                NumberDecimalSeparator = "."
+            };
+
+            string x = Properties.Settings.Default.TextX.ToString(numberFormatInfo);
+            string y = Properties.Settings.Default.TextY.ToString(numberFormatInfo);
+            string text = Properties.Settings.Default.Text;
+
+            string fillColor = ColorTranslator.ToHtml(svgEditorProperties.FillColor);
+
+            scintilla.InsertText(scintilla.CurrentPosition, $"<text x=\"{x}\" y=\"{y}\" fill=\"{fillColor}\" >{text}</text>{Environment.NewLine}");
         }
 
         private void saveToolStripMenuItem_Click(object sender, EventArgs e)

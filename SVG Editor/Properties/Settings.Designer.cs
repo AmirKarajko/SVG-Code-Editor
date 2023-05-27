@@ -226,5 +226,41 @@ namespace SVG_Editor.Properties {
                 this["RectangleRX"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal TextX {
+            get {
+                return ((decimal)(this["TextX"]));
+            }
+            set {
+                this["TextX"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal TextY {
+            get {
+                return ((decimal)(this["TextY"]));
+            }
+            set {
+                this["TextY"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        public string Text {
+            get {
+                return ((string)(this["Text"]));
+            }
+            set {
+                this["Text"] = value;
+            }
+        }
     }
 }
