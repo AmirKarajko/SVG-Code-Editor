@@ -44,10 +44,11 @@
             this.addCircleToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addLineToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addRectangleToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addTextToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.aboutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.colorDialog = new System.Windows.Forms.ColorDialog();
-            this.addTextToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addEllipseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).BeginInit();
             this.splitContainer1.Panel1.SuspendLayout();
             this.splitContainer1.Panel2.SuspendLayout();
@@ -92,7 +93,7 @@
             // 
             this.splitContainer2.Dock = System.Windows.Forms.DockStyle.Fill;
             this.splitContainer2.Location = new System.Drawing.Point(0, 0);
-            this.splitContainer2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.splitContainer2.Margin = new System.Windows.Forms.Padding(4);
             this.splitContainer2.Name = "splitContainer2";
             // 
             // splitContainer2.Panel1
@@ -121,7 +122,7 @@
             // 
             this.propertyGrid.Dock = System.Windows.Forms.DockStyle.Fill;
             this.propertyGrid.Location = new System.Drawing.Point(0, 0);
-            this.propertyGrid.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.propertyGrid.Margin = new System.Windows.Forms.Padding(4);
             this.propertyGrid.Name = "propertyGrid";
             this.propertyGrid.Size = new System.Drawing.Size(477, 662);
             this.propertyGrid.TabIndex = 0;
@@ -184,6 +185,7 @@
             // 
             this.addToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.addCircleToolStripMenuItem,
+            this.addEllipseToolStripMenuItem,
             this.addLineToolStripMenuItem,
             this.addRectangleToolStripMenuItem,
             this.addTextToolStripMenuItem});
@@ -218,6 +220,13 @@
             this.addRectangleToolStripMenuItem.Text = "Add Rectangle";
             this.addRectangleToolStripMenuItem.Click += new System.EventHandler(this.addRectangleToolStripMenuItem_Click);
             // 
+            // addTextToolStripMenuItem
+            // 
+            this.addTextToolStripMenuItem.Name = "addTextToolStripMenuItem";
+            this.addTextToolStripMenuItem.Size = new System.Drawing.Size(281, 26);
+            this.addTextToolStripMenuItem.Text = "Add Text";
+            this.addTextToolStripMenuItem.Click += new System.EventHandler(this.addTextToolStripMenuItem_Click);
+            // 
             // toolStripMenuItem1
             // 
             this.toolStripMenuItem1.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
@@ -233,12 +242,12 @@
             this.aboutToolStripMenuItem.Text = "About";
             this.aboutToolStripMenuItem.Click += new System.EventHandler(this.aboutToolStripMenuItem_Click);
             // 
-            // addTextToolStripMenuItem
+            // addEllipseToolStripMenuItem
             // 
-            this.addTextToolStripMenuItem.Name = "addTextToolStripMenuItem";
-            this.addTextToolStripMenuItem.Size = new System.Drawing.Size(281, 26);
-            this.addTextToolStripMenuItem.Text = "Add Text";
-            this.addTextToolStripMenuItem.Click += new System.EventHandler(this.addTextToolStripMenuItem_Click);
+            this.addEllipseToolStripMenuItem.Name = "addEllipseToolStripMenuItem";
+            this.addEllipseToolStripMenuItem.Size = new System.Drawing.Size(281, 26);
+            this.addEllipseToolStripMenuItem.Text = "Add Ellipse";
+            this.addEllipseToolStripMenuItem.Click += new System.EventHandler(this.addEllipseToolStripMenuItem_Click);
             // 
             // MainForm
             // 
@@ -291,6 +300,7 @@
         private System.Windows.Forms.SplitContainer splitContainer2;
         private System.Windows.Forms.PropertyGrid propertyGrid;
         private System.Windows.Forms.ToolStripMenuItem addTextToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addEllipseToolStripMenuItem;
     }
 }
 

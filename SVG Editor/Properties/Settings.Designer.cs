@@ -322,5 +322,53 @@ namespace SVG_Editor.Properties {
                 this["StrokeEnabled"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal EllipseCX {
+            get {
+                return ((decimal)(this["EllipseCX"]));
+            }
+            set {
+                this["EllipseCX"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal EllipseCY {
+            get {
+                return ((decimal)(this["EllipseCY"]));
+            }
+            set {
+                this["EllipseCY"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal EllipseRX {
+            get {
+                return ((decimal)(this["EllipseRX"]));
+            }
+            set {
+                this["EllipseRX"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal EllipseRY {
+            get {
+                return ((decimal)(this["EllipseRY"]));
+            }
+            set {
+                this["EllipseRY"] = value;
+            }
+        }
     }
 }

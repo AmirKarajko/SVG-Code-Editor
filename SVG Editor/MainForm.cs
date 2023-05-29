@@ -18,6 +18,7 @@ namespace SVG_Editor
 
 
         private AddCircleForm addCircleForm;
+        private AddEllipseForm addEllipseForm;
         private AddLineForm addLineForm;
         private AddRectangleForm addRectangleForm;
         private AddTextForm addTextForm;
@@ -28,6 +29,7 @@ namespace SVG_Editor
             InitializeComponent();
 
             addCircleForm = new AddCircleForm(this);
+            addEllipseForm = new AddEllipseForm(this);
             addLineForm = new AddLineForm(this);
             addRectangleForm = new AddRectangleForm(this);
             addTextForm = new AddTextForm(this);
@@ -227,6 +229,41 @@ namespace SVG_Editor
             string fillOpacity = Properties.Settings.Default.FillOpacity.ToString(numberFormatInfo);
 
             scintilla.InsertText(scintilla.CurrentPosition, $"<text x=\"{x}\" y=\"{y}\" " + (svgEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\"" : "fill=\"none\"") + $" >{text}</text>{Environment.NewLine}");
+        }
+
+        private void addEllipseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            if (addEllipseForm.Visible)
+            {
+                addEllipseForm.Focus();
+            }
+            else
+            {
+                addEllipseForm.Show(this);
+            }
+        }
+
+        public void AddEllipse()
+        {
+            NumberFormatInfo numberFormatInfo = new NumberFormatInfo()
+            {
+                NumberDecimalSeparator = "."
+            };
+
+            string cx = Properties.Settings.Default.EllipseCX.ToString(numberFormatInfo);
+            string cy = Properties.Settings.Default.EllipseCY.ToString(numberFormatInfo);
+            string rx = Properties.Settings.Default.EllipseRX.ToString(numberFormatInfo);
+            string ry = Properties.Settings.Default.EllipseRY.ToString(numberFormatInfo);
+
+            string fillColor = ColorTranslator.ToHtml(svgEditorProperties.FillColor);
+            string strokeColor = ColorTranslator.ToHtml(svgEditorProperties.StrokeColor);
+
+            string strokeWidth = Properties.Settings.Default.StrokeWidth.ToString(numberFormatInfo);
+
+            string fillOpacity = Properties.Settings.Default.FillOpacity.ToString(numberFormatInfo);
+            string strokeOpacity = Properties.Settings.Default.StrokeOpacity.ToString(numberFormatInfo);
+
+            scintilla.InsertText(scintilla.CurrentPosition, $"<ellipse cx=\"{cx}\" cy=\"{cy}\" rx=\"{rx}\" ry=\"{ry}\" " + (svgEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\"" : "fill=\"none\"") + " " + (svgEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-opacity=\"{strokeOpacity}\"" : "") + $" stroke-width=\"{strokeWidth}\" />{Environment.NewLine}");
         }
 
         private void saveToolStripMenuItem_Click(object sender, EventArgs e)
