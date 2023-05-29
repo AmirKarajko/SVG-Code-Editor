@@ -81,6 +81,56 @@ namespace SVG_Editor
         }
 
         [Category("Document")]
+        [Description("ViewBox min-x for SVG viewport.")]
+        public double ViewBoxMinX
+        {
+            get
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    return Properties.Settings.Default.ViewBoxMinX;
+                }
+                else
+                {
+                    return 0;
+                }
+            }
+            set
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    Properties.Settings.Default.ViewBoxMinX = value;
+                    Properties.Settings.Default.Save();
+                }
+            }
+        }
+
+        [Category("Document")]
+        [Description("ViewBox min-y for SVG viewport.")]
+        public double ViewBoxMinY
+        {
+            get
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    return Properties.Settings.Default.ViewBoxMinY;
+                }
+                else
+                {
+                    return 0;
+                }
+            }
+            set
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    Properties.Settings.Default.ViewBoxMinY = value;
+                    Properties.Settings.Default.Save();
+                }
+            }
+        }
+
+        [Category("Document")]
         [Description("ViewBox width for SVG viewport.")]
         public double ViewBoxWidth
         {

@@ -262,5 +262,29 @@ namespace SVG_Editor.Properties {
                 this["Text"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public double ViewBoxMinX {
+            get {
+                return ((double)(this["ViewBoxMinX"]));
+            }
+            set {
+                this["ViewBoxMinX"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public double ViewBoxMinY {
+            get {
+                return ((double)(this["ViewBoxMinY"]));
+            }
+            set {
+                this["ViewBoxMinY"] = value;
+            }
+        }
     }
 }

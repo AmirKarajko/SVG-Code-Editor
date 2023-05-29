@@ -71,10 +71,10 @@ namespace SVG_Editor
         private void scintilla_TextChanged(object sender, EventArgs e)
         {
             sb = new StringBuilder();
-            sb.Append("<svg viewBox=\"0 0 " + svgEditorProperties.ViewBoxWidth + " " + svgEditorProperties.ViewBoxHeight + "\"");
-            sb.Append(" xmlns=\"http://www.w3.org/2000/svg\">\n");
+            sb.Append($"<svg viewBox=\"{svgEditorProperties.ViewBoxMinX} {svgEditorProperties.ViewBoxMinY} {svgEditorProperties.ViewBoxWidth} {svgEditorProperties.ViewBoxHeight}\"");
+            sb.Append($" xmlns=\"http://www.w3.org/2000/svg\">{Environment.NewLine}");
 
-            chromiumWebBrowser.LoadHtml(sb.ToString() + scintilla.Text + "\n</svg>");
+            chromiumWebBrowser.LoadHtml(sb.ToString() + scintilla.Text + $"{Environment.NewLine}</svg>");
 
 
             var maxLineNumberCharLength = scintilla.Lines.Count.ToString().Length;
