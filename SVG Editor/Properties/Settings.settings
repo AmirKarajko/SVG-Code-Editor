@@ -11,11 +11,8 @@
     <Setting Name="StrokeWidth" Type="System.Double" Scope="User">
       <Value Profile="(Default)">1</Value>
     </Setting>
-    <Setting Name="ViewBoxSizeWidth" Type="System.Double" Scope="User">
-      <Value Profile="(Default)">512</Value>
-    </Setting>
-    <Setting Name="ViewBoxSizeHeight" Type="System.Double" Scope="User">
-      <Value Profile="(Default)">512</Value>
+    <Setting Name="ViewBoxSize" Type="System.Drawing.Size" Scope="User">
+      <Value Profile="(Default)">512, 512</Value>
     </Setting>
     <Setting Name="CircleCX" Type="System.Decimal" Scope="User">
       <Value Profile="(Default)">0</Value>
@@ -62,11 +59,8 @@
     <Setting Name="Text" Type="System.String" Scope="User">
       <Value Profile="(Default)" />
     </Setting>
-    <Setting Name="ViewBoxMinX" Type="System.Double" Scope="User">
-      <Value Profile="(Default)">0</Value>
-    </Setting>
-    <Setting Name="ViewBoxMinY" Type="System.Double" Scope="User">
-      <Value Profile="(Default)">0</Value>
+    <Setting Name="ViewBoxMin" Type="System.Drawing.Point" Scope="User">
+      <Value Profile="(Default)">0, 0</Value>
     </Setting>
     <Setting Name="RectangleRY" Type="System.Decimal" Scope="User">
       <Value Profile="(Default)">0</Value>
