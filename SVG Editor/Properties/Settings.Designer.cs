@@ -286,5 +286,17 @@ namespace SVG_Editor.Properties {
                 this["ViewBoxMinY"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal RectangleRY {
+            get {
+                return ((decimal)(this["RectangleRY"]));
+            }
+            set {
+                this["RectangleRY"] = value;
+            }
+        }
     }
 }

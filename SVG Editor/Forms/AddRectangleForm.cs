@@ -11,8 +11,8 @@ namespace SVG_Editor
         {
             InitializeComponent();
 
-            xNumericUpDown.Minimum = yNumericUpDown.Minimum = widthNumericUpDown.Minimum = heightNumericUpDown.Minimum = rxNumericUpDown.Minimum = decimal.MinValue;
-            xNumericUpDown.Maximum = yNumericUpDown.Maximum = widthNumericUpDown.Maximum = heightNumericUpDown.Maximum = rxNumericUpDown.Maximum = decimal.MaxValue;
+            xNumericUpDown.Minimum = yNumericUpDown.Minimum = widthNumericUpDown.Minimum = heightNumericUpDown.Minimum = rxNumericUpDown.Minimum = ryNumericUpDown.Minimum = decimal.MinValue;
+            xNumericUpDown.Maximum = yNumericUpDown.Maximum = widthNumericUpDown.Maximum = heightNumericUpDown.Maximum = rxNumericUpDown.Maximum = ryNumericUpDown.Maximum = decimal.MaxValue;
         }
 
         public AddRectangleForm(MainForm mainForm) : this()
@@ -33,6 +33,7 @@ namespace SVG_Editor
             widthNumericUpDown.Value = Properties.Settings.Default.RectangleWidth;
             heightNumericUpDown.Value = Properties.Settings.Default.RectangleHeight;
             rxNumericUpDown.Value = Properties.Settings.Default.RectangleX;
+            ryNumericUpDown.Value = Properties.Settings.Default.RectangleRY;
         }
 
         private void xNumericUpDown_ValueChanged(object sender, EventArgs e)
@@ -62,6 +63,12 @@ namespace SVG_Editor
         private void rxNumericUpDown_ValueChanged(object sender, EventArgs e)
         {
             Properties.Settings.Default.RectangleRX = rxNumericUpDown.Value;
+            Properties.Settings.Default.Save();
+        }
+
+        private void ryNumericUpDown_ValueChanged(object sender, EventArgs e)
+        {
+            Properties.Settings.Default.RectangleRY = ryNumericUpDown.Value;
             Properties.Settings.Default.Save();
         }
 

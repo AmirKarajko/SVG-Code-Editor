@@ -181,13 +181,14 @@ namespace SVG_Editor
             string width = Properties.Settings.Default.RectangleWidth.ToString(numberFormatInfo);
             string height = Properties.Settings.Default.RectangleHeight.ToString(numberFormatInfo);
             string rx = Properties.Settings.Default.RectangleRX.ToString(numberFormatInfo);
+            string ry = Properties.Settings.Default.RectangleRY.ToString(numberFormatInfo);
 
             string fillColor = ColorTranslator.ToHtml(svgEditorProperties.FillColor);
             string strokeColor = ColorTranslator.ToHtml(svgEditorProperties.StrokeColor);
 
             string strokeWidth = Properties.Settings.Default.StrokeWidth.ToString(numberFormatInfo);
 
-            scintilla.InsertText(scintilla.CurrentPosition, $"<rect x=\"{x}\" y=\"{y}\" width=\"{width}\" height=\"{height}\" rx=\"{rx}\" fill=\"{fillColor}\" stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" />{Environment.NewLine}");
+            scintilla.InsertText(scintilla.CurrentPosition, $"<rect x=\"{x}\" y=\"{y}\" width=\"{width}\" height=\"{height}\" rx=\"{rx}\" ry=\"{ry}\" fill=\"{fillColor}\" stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" />{Environment.NewLine}");
         }
 
         private void addTextToolStripMenuItem_Click(object sender, EventArgs e)
