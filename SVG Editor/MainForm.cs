@@ -196,7 +196,7 @@ namespace SVG_Editor
             string fillOpacity = Properties.Settings.Default.FillOpacity.ToString(numberFormatInfo);
             string strokeOpacity = Properties.Settings.Default.StrokeOpacity.ToString(numberFormatInfo);
 
-            scintilla.InsertText(scintilla.CurrentPosition, $"<rect x=\"{x}\" y=\"{y}\" width=\"{width}\" height=\"{height}\" rx=\"{rx}\" ry=\"{ry}\"" + (svgEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\"" : "fill=\"none\"") + " " + (svgEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-opacity=\"{strokeOpacity}\"" : "") + $" stroke-width=\"{strokeWidth}\" />{Environment.NewLine}");
+            scintilla.InsertText(scintilla.CurrentPosition, $"<rect x=\"{x}\" y=\"{y}\" width=\"{width}\" height=\"{height}\" rx=\"{rx}\" ry=\"{ry}\" " + (svgEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\"" : "fill=\"none\"") + " " + (svgEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-opacity=\"{strokeOpacity}\"" : "") + $" stroke-width=\"{strokeWidth}\" />{Environment.NewLine}");
         }
 
         private void addTextToolStripMenuItem_Click(object sender, EventArgs e)
