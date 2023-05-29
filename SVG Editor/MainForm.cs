@@ -232,6 +232,8 @@ namespace SVG_Editor
         private void saveToolStripMenuItem_Click(object sender, EventArgs e)
         {
             SaveFileDialog saveFileDialog = new SaveFileDialog();
+            saveFileDialog.Filter = "Scalable Vector Graphics (*.svg)|*.svg";
+
             if(saveFileDialog.ShowDialog() == DialogResult.OK)
             {
                 File.WriteAllText(saveFileDialog.FileName, sb.ToString() + scintilla.Text + "</svg>");
