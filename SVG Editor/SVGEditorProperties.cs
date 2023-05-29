@@ -55,6 +55,56 @@ namespace SVG_Editor
             }
         }
 
+        [Category("Opacity")]
+        [Description("Fill opacity for SVG objects.")]
+        public double FillOpacity
+        {
+            get
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    return Properties.Settings.Default.FillOpacity;
+                }
+                else
+                {
+                    return 1;
+                }
+            }
+            set
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    Properties.Settings.Default.FillOpacity = value;
+                    Properties.Settings.Default.Save();
+                }
+            }
+        }
+
+        [Category("Opacity")]
+        [Description("Stroke opacity for SVG objects.")]
+        public double StrokeOpacity
+        {
+            get
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    return Properties.Settings.Default.StrokeOpacity;
+                }
+                else
+                {
+                    return 1;
+                }
+            }
+            set
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    Properties.Settings.Default.StrokeOpacity = value;
+                    Properties.Settings.Default.Save();
+                }
+            }
+        }
+
         [Category("Stroke")]
         [Description("Stroke width for SVG objects.")]
         public double StrokeWidth

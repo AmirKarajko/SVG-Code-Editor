@@ -125,7 +125,10 @@ namespace SVG_Editor
 
             string strokeWidth = Properties.Settings.Default.StrokeWidth.ToString(numberFormatInfo);
 
-            scintilla.InsertText(scintilla.CurrentPosition, $"<circle cx=\"{cx}\" cy=\"{cy}\" r=\"{r}\" fill=\"{fillColor}\" stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" />{Environment.NewLine}");
+            string fillOpacity = Properties.Settings.Default.FillOpacity.ToString(numberFormatInfo);
+            string strokeOpacity = Properties.Settings.Default.StrokeOpacity.ToString(numberFormatInfo);
+
+            scintilla.InsertText(scintilla.CurrentPosition, $"<circle cx=\"{cx}\" cy=\"{cy}\" r=\"{r}\" fill=\"{fillColor}\" stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" fill-opacity=\"{fillOpacity}\" stroke-opacity=\"{strokeOpacity}\" />{Environment.NewLine}");
         }
 
         private void addLineToolStripMenuItem_Click(object sender, EventArgs e)
@@ -154,7 +157,9 @@ namespace SVG_Editor
 
             string strokeColor = ColorTranslator.ToHtml(svgEditorProperties.StrokeColor);
 
-            scintilla.InsertText(scintilla.CurrentPosition, $"<line x1=\"{x1}\" y1=\"{y1}\" x2=\"{x2}\" y2=\"{y2}\" stroke=\"{strokeColor}\" />{Environment.NewLine}");
+            string strokeOpacity = Properties.Settings.Default.StrokeOpacity.ToString(numberFormatInfo);
+
+            scintilla.InsertText(scintilla.CurrentPosition, $"<line x1=\"{x1}\" y1=\"{y1}\" x2=\"{x2}\" y2=\"{y2}\" stroke=\"{strokeColor}\" stroke-opacity=\"{strokeOpacity}\" />{Environment.NewLine}");
         }
 
         private void addRectangleToolStripMenuItem_Click(object sender, EventArgs e)
@@ -188,7 +193,10 @@ namespace SVG_Editor
 
             string strokeWidth = Properties.Settings.Default.StrokeWidth.ToString(numberFormatInfo);
 
-            scintilla.InsertText(scintilla.CurrentPosition, $"<rect x=\"{x}\" y=\"{y}\" width=\"{width}\" height=\"{height}\" rx=\"{rx}\" ry=\"{ry}\" fill=\"{fillColor}\" stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" />{Environment.NewLine}");
+            string fillOpacity = Properties.Settings.Default.FillOpacity.ToString(numberFormatInfo);
+            string strokeOpacity = Properties.Settings.Default.StrokeOpacity.ToString(numberFormatInfo);
+
+            scintilla.InsertText(scintilla.CurrentPosition, $"<rect x=\"{x}\" y=\"{y}\" width=\"{width}\" height=\"{height}\" rx=\"{rx}\" ry=\"{ry}\" fill=\"{fillColor}\" stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" fill-opacity=\"{fillOpacity}\" stroke-opacity=\"{strokeOpacity}\" />{Environment.NewLine}");
         }
 
         private void addTextToolStripMenuItem_Click(object sender, EventArgs e)
@@ -216,7 +224,9 @@ namespace SVG_Editor
 
             string fillColor = ColorTranslator.ToHtml(svgEditorProperties.FillColor);
 
-            scintilla.InsertText(scintilla.CurrentPosition, $"<text x=\"{x}\" y=\"{y}\" fill=\"{fillColor}\" >{text}</text>{Environment.NewLine}");
+            string fillOpacity = Properties.Settings.Default.FillOpacity.ToString(numberFormatInfo);
+
+            scintilla.InsertText(scintilla.CurrentPosition, $"<text x=\"{x}\" y=\"{y}\" fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\" >{text}</text>{Environment.NewLine}");
         }
 
         private void saveToolStripMenuItem_Click(object sender, EventArgs e)
