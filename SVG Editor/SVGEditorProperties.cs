@@ -5,7 +5,7 @@ namespace SVG_Editor
 {
     internal class SVGEditorProperties
     {
-        [Category("Color")]
+        [Category("Fill")]
         [Description("Fill color for SVG objects.")]
         public Color FillColor
         {
@@ -30,7 +30,7 @@ namespace SVG_Editor
             }
         }
 
-        [Category("Color")]
+        [Category("Stroke")]
         [Description("Stroke color for SVG objects.")]
         public Color StrokeColor
         {
@@ -50,6 +50,56 @@ namespace SVG_Editor
                 if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
                 {
                     Properties.Settings.Default.StrokeColor = value;
+                    Properties.Settings.Default.Save();
+                }
+            }
+        }
+
+        [Category("Fill")]
+        [Description("Fill opacity for SVG objects.")]
+        public double FillOpacity
+        {
+            get
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    return Properties.Settings.Default.FillOpacity;
+                }
+                else
+                {
+                    return 1;
+                }
+            }
+            set
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    Properties.Settings.Default.FillOpacity = value;
+                    Properties.Settings.Default.Save();
+                }
+            }
+        }
+
+        [Category("Stroke")]
+        [Description("Stroke opacity for SVG objects.")]
+        public double StrokeOpacity
+        {
+            get
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    return Properties.Settings.Default.StrokeOpacity;
+                }
+                else
+                {
+                    return 1;
+                }
+            }
+            set
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    Properties.Settings.Default.StrokeOpacity = value;
                     Properties.Settings.Default.Save();
                 }
             }

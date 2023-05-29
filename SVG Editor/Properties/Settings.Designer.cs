@@ -298,5 +298,29 @@ namespace SVG_Editor.Properties {
                 this["RectangleRY"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("1")]
+        public double FillOpacity {
+            get {
+                return ((double)(this["FillOpacity"]));
+            }
+            set {
+                this["FillOpacity"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("1")]
+        public double StrokeOpacity {
+            get {
+                return ((double)(this["StrokeOpacity"]));
+            }
+            set {
+                this["StrokeOpacity"] = value;
+            }
+        }
     }
 }
