@@ -5,7 +5,7 @@ namespace SVG_Editor
 {
     internal class SVGEditorProperties
     {
-        [Category("Color")]
+        [Category("Fill")]
         [Description("Fill color for SVG objects.")]
         public Color FillColor
         {
@@ -30,7 +30,7 @@ namespace SVG_Editor
             }
         }
 
-        [Category("Color")]
+        [Category("Stroke")]
         [Description("Stroke color for SVG objects.")]
         public Color StrokeColor
         {
@@ -55,7 +55,7 @@ namespace SVG_Editor
             }
         }
 
-        [Category("Opacity")]
+        [Category("Fill")]
         [Description("Fill opacity for SVG objects.")]
         public double FillOpacity
         {
@@ -80,7 +80,7 @@ namespace SVG_Editor
             }
         }
 
-        [Category("Opacity")]
+        [Category("Stroke")]
         [Description("Stroke opacity for SVG objects.")]
         public double StrokeOpacity
         {
