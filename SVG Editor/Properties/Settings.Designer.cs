@@ -298,5 +298,29 @@ namespace SVG_Editor.Properties {
                 this["StrokeOpacity"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("True")]
+        public bool FillEnabled {
+            get {
+                return ((bool)(this["FillEnabled"]));
+            }
+            set {
+                this["FillEnabled"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("False")]
+        public bool StrokeEnabled {
+            get {
+                return ((bool)(this["StrokeEnabled"]));
+            }
+            set {
+                this["StrokeEnabled"] = value;
+            }
+        }
     }
 }

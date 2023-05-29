@@ -30,6 +30,31 @@ namespace SVG_Editor
             }
         }
 
+        [Category("Fill")]
+        [Description("Fill enabled for SVG objects.")]
+        public bool FillEnabled
+        {
+            get
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    return Properties.Settings.Default.FillEnabled;
+                }
+                else
+                {
+                    return true;
+                }
+            }
+            set
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    Properties.Settings.Default.FillEnabled = value;
+                    Properties.Settings.Default.Save();
+                }
+            }
+        }
+
         [Category("Stroke")]
         [Description("Stroke color for SVG objects.")]
         public Color StrokeColor
@@ -50,6 +75,31 @@ namespace SVG_Editor
                 if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
                 {
                     Properties.Settings.Default.StrokeColor = value;
+                    Properties.Settings.Default.Save();
+                }
+            }
+        }
+
+        [Category("Stroke")]
+        [Description("Stroke enabled for SVG objects.")]
+        public bool StrokeEnabled
+        {
+            get
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    return Properties.Settings.Default.StrokeEnabled;
+                }
+                else
+                {
+                    return false;
+                }
+            }
+            set
+            {
+                if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
+                {
+                    Properties.Settings.Default.StrokeEnabled = value;
                     Properties.Settings.Default.Save();
                 }
             }
