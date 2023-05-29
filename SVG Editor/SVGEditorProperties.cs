@@ -181,14 +181,14 @@ namespace SVG_Editor
         }
 
         [Category("Document")]
-        [Description("ViewBox width for SVG viewport.")]
-        public double ViewBoxWidth
+        [Description("ViewBox size width for SVG viewport.")]
+        public double ViewBoxSizeWidth
         {
             get
             {
                 if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
                 {
-                    return Properties.Settings.Default.ViewBoxWidth;
+                    return Properties.Settings.Default.ViewBoxSizeWidth;
                 }
                 else
                 {
@@ -199,21 +199,21 @@ namespace SVG_Editor
             {
                 if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
                 {
-                    Properties.Settings.Default.ViewBoxWidth = value;
+                    Properties.Settings.Default.ViewBoxSizeWidth = value;
                     Properties.Settings.Default.Save();
                 }
             }
         }
 
         [Category("Document")]
-        [Description("ViewBox height for SVG viewport.")]
-        public double ViewBoxHeight
+        [Description("ViewBox size height for SVG viewport.")]
+        public double ViewBoxSizeHeight
         {
             get
             {
                 if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
                 {
-                    return Properties.Settings.Default.ViewBoxHeight;
+                    return Properties.Settings.Default.ViewBoxSizeHeight;
                 }
                 else
                 {
@@ -224,7 +224,7 @@ namespace SVG_Editor
             {
                 if (LicenseManager.UsageMode == LicenseUsageMode.Runtime)
                 {
-                    Properties.Settings.Default.ViewBoxHeight = value;
+                    Properties.Settings.Default.ViewBoxSizeHeight = value;
                     Properties.Settings.Default.Save();
                 }
             }
