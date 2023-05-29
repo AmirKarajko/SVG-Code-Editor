@@ -11,10 +11,10 @@
     <Setting Name="StrokeWidth" Type="System.Double" Scope="User">
       <Value Profile="(Default)">1</Value>
     </Setting>
-    <Setting Name="ViewBoxWidth" Type="System.Double" Scope="User">
+    <Setting Name="ViewBoxSizeWidth" Type="System.Double" Scope="User">
       <Value Profile="(Default)">512</Value>
     </Setting>
-    <Setting Name="ViewBoxHeight" Type="System.Double" Scope="User">
+    <Setting Name="ViewBoxSizeHeight" Type="System.Double" Scope="User">
       <Value Profile="(Default)">512</Value>
     </Setting>
     <Setting Name="CircleCX" Type="System.Decimal" Scope="User">
