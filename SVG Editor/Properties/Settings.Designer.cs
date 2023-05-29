@@ -61,25 +61,13 @@ namespace SVG_Editor.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("512")]
-        public double ViewBoxSizeWidth {
+        [global::System.Configuration.DefaultSettingValueAttribute("512, 512")]
+        public global::System.Drawing.Size ViewBoxSize {
             get {
-                return ((double)(this["ViewBoxSizeWidth"]));
+                return ((global::System.Drawing.Size)(this["ViewBoxSize"]));
             }
             set {
-                this["ViewBoxSizeWidth"] = value;
-            }
-        }
-        
-        [global::System.Configuration.UserScopedSettingAttribute()]
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("512")]
-        public double ViewBoxSizeHeight {
-            get {
-                return ((double)(this["ViewBoxSizeHeight"]));
-            }
-            set {
-                this["ViewBoxSizeHeight"] = value;
+                this["ViewBoxSize"] = value;
             }
         }
         
@@ -265,25 +253,13 @@ namespace SVG_Editor.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("0")]
-        public double ViewBoxMinX {
+        [global::System.Configuration.DefaultSettingValueAttribute("0, 0")]
+        public global::System.Drawing.Point ViewBoxMin {
             get {
-                return ((double)(this["ViewBoxMinX"]));
+                return ((global::System.Drawing.Point)(this["ViewBoxMin"]));
             }
             set {
-                this["ViewBoxMinX"] = value;
-            }
-        }
-        
-        [global::System.Configuration.UserScopedSettingAttribute()]
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("0")]
-        public double ViewBoxMinY {
-            get {
-                return ((double)(this["ViewBoxMinY"]));
-            }
-            set {
-                this["ViewBoxMinY"] = value;
+                this["ViewBoxMin"] = value;
             }
         }
         
