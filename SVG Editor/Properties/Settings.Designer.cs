@@ -370,5 +370,101 @@ namespace SVG_Editor.Properties {
                 this["EllipseRY"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal PolygonPointX1 {
+            get {
+                return ((decimal)(this["PolygonPointX1"]));
+            }
+            set {
+                this["PolygonPointX1"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal PolygonPointY1 {
+            get {
+                return ((decimal)(this["PolygonPointY1"]));
+            }
+            set {
+                this["PolygonPointY1"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal PolygonPointX2 {
+            get {
+                return ((decimal)(this["PolygonPointX2"]));
+            }
+            set {
+                this["PolygonPointX2"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal PolygonPointY2 {
+            get {
+                return ((decimal)(this["PolygonPointY2"]));
+            }
+            set {
+                this["PolygonPointY2"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal PolygonPointX3 {
+            get {
+                return ((decimal)(this["PolygonPointX3"]));
+            }
+            set {
+                this["PolygonPointX3"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal PolygonPointY3 {
+            get {
+                return ((decimal)(this["PolygonPointY3"]));
+            }
+            set {
+                this["PolygonPointY3"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal PolygonPointX4 {
+            get {
+                return ((decimal)(this["PolygonPointX4"]));
+            }
+            set {
+                this["PolygonPointX4"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal PolygonPointY4 {
+            get {
+                return ((decimal)(this["PolygonPointY4"]));
+            }
+            set {
+                this["PolygonPointY4"] = value;
+            }
+        }
     }
 }
