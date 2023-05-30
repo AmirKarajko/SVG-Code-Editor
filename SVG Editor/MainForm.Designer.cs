@@ -42,13 +42,14 @@
             this.closeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addCircleToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addEllipseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addLineToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addRectangleToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addTextToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.aboutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.colorDialog = new System.Windows.Forms.ColorDialog();
-            this.addEllipseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addPolygonToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).BeginInit();
             this.splitContainer1.Panel1.SuspendLayout();
             this.splitContainer1.Panel2.SuspendLayout();
@@ -187,6 +188,7 @@
             this.addCircleToolStripMenuItem,
             this.addEllipseToolStripMenuItem,
             this.addLineToolStripMenuItem,
+            this.addPolygonToolStripMenuItem,
             this.addRectangleToolStripMenuItem,
             this.addTextToolStripMenuItem});
             this.addToolStripMenuItem.Name = "addToolStripMenuItem";
@@ -201,6 +203,13 @@
             this.addCircleToolStripMenuItem.Size = new System.Drawing.Size(281, 26);
             this.addCircleToolStripMenuItem.Text = "Add Circle";
             this.addCircleToolStripMenuItem.Click += new System.EventHandler(this.addCircleToolStripMenuItem_Click);
+            // 
+            // addEllipseToolStripMenuItem
+            // 
+            this.addEllipseToolStripMenuItem.Name = "addEllipseToolStripMenuItem";
+            this.addEllipseToolStripMenuItem.Size = new System.Drawing.Size(281, 26);
+            this.addEllipseToolStripMenuItem.Text = "Add Ellipse";
+            this.addEllipseToolStripMenuItem.Click += new System.EventHandler(this.addEllipseToolStripMenuItem_Click);
             // 
             // addLineToolStripMenuItem
             // 
@@ -242,12 +251,12 @@
             this.aboutToolStripMenuItem.Text = "About";
             this.aboutToolStripMenuItem.Click += new System.EventHandler(this.aboutToolStripMenuItem_Click);
             // 
-            // addEllipseToolStripMenuItem
+            // addPolygonToolStripMenuItem
             // 
-            this.addEllipseToolStripMenuItem.Name = "addEllipseToolStripMenuItem";
-            this.addEllipseToolStripMenuItem.Size = new System.Drawing.Size(281, 26);
-            this.addEllipseToolStripMenuItem.Text = "Add Ellipse";
-            this.addEllipseToolStripMenuItem.Click += new System.EventHandler(this.addEllipseToolStripMenuItem_Click);
+            this.addPolygonToolStripMenuItem.Name = "addPolygonToolStripMenuItem";
+            this.addPolygonToolStripMenuItem.Size = new System.Drawing.Size(281, 26);
+            this.addPolygonToolStripMenuItem.Text = "Add Polygon";
+            this.addPolygonToolStripMenuItem.Click += new System.EventHandler(this.addPolygonToolStripMenuItem_Click);
             // 
             // MainForm
             // 
@@ -301,6 +310,7 @@
         private System.Windows.Forms.PropertyGrid propertyGrid;
         private System.Windows.Forms.ToolStripMenuItem addTextToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem addEllipseToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addPolygonToolStripMenuItem;
     }
 }
 

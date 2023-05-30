@@ -20,6 +20,7 @@ namespace SVG_Editor
         private AddCircleForm addCircleForm;
         private AddEllipseForm addEllipseForm;
         private AddLineForm addLineForm;
+        private AddPolygonForm addPolygonForm;
         private AddRectangleForm addRectangleForm;
         private AddTextForm addTextForm;
 
@@ -31,6 +32,7 @@ namespace SVG_Editor
             addCircleForm = new AddCircleForm(this);
             addEllipseForm = new AddEllipseForm(this);
             addLineForm = new AddLineForm(this);
+            addPolygonForm = new AddPolygonForm(this);
             addRectangleForm = new AddRectangleForm(this);
             addTextForm = new AddTextForm(this);
 
@@ -162,6 +164,45 @@ namespace SVG_Editor
             string strokeOpacity = Properties.Settings.Default.StrokeOpacity.ToString(numberFormatInfo);
 
             scintilla.InsertText(scintilla.CurrentPosition, $"<line x1=\"{x1}\" y1=\"{y1}\" x2=\"{x2}\" y2=\"{y2}\" " + (svgEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-opacity=\"{strokeOpacity}\"" : "") + $" />{Environment.NewLine}");
+        }
+
+        private void addPolygonToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            if (addPolygonForm.Visible)
+            {
+                addPolygonForm.Focus();
+            }
+            else
+            {
+                addPolygonForm.Show(this);
+            }
+        }
+
+        public void AddPolygon()
+        {
+            NumberFormatInfo numberFormatInfo = new NumberFormatInfo()
+            {
+                NumberDecimalSeparator = "."
+            };
+
+            string x1 = Properties.Settings.Default.PolygonPointX1.ToString(numberFormatInfo);
+            string y1 = Properties.Settings.Default.PolygonPointY1.ToString(numberFormatInfo);
+            string x2 = Properties.Settings.Default.PolygonPointX2.ToString(numberFormatInfo);
+            string y2 = Properties.Settings.Default.PolygonPointY2.ToString(numberFormatInfo);
+            string x3 = Properties.Settings.Default.PolygonPointX3.ToString(numberFormatInfo);
+            string y3 = Properties.Settings.Default.PolygonPointY3.ToString(numberFormatInfo);
+            string x4 = Properties.Settings.Default.PolygonPointX4.ToString(numberFormatInfo);
+            string y4 = Properties.Settings.Default.PolygonPointY4.ToString(numberFormatInfo);
+
+            string fillColor = ColorTranslator.ToHtml(svgEditorProperties.FillColor);
+            string strokeColor = ColorTranslator.ToHtml(svgEditorProperties.StrokeColor);
+
+            string strokeWidth = Properties.Settings.Default.StrokeWidth.ToString(numberFormatInfo);
+
+            string fillOpacity = Properties.Settings.Default.FillOpacity.ToString(numberFormatInfo);
+            string strokeOpacity = Properties.Settings.Default.StrokeOpacity.ToString(numberFormatInfo);
+
+            scintilla.InsertText(scintilla.CurrentPosition, $"<polygon points=\"{x1},{y1} {x2},{y2} {x3},{y3} {x4},{y4}\" " + (svgEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\" " : "fill=\"none\" ") + (svgEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-opacity=\"{strokeOpacity}\" stroke-width=\"{strokeWidth}\" " : "")  + $"/>{Environment.NewLine}");
         }
 
         private void addRectangleToolStripMenuItem_Click(object sender, EventArgs e)
