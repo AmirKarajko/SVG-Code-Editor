@@ -324,5 +324,15 @@ namespace SVG_Editor
         {
             scintilla.ClearAll();
         }
+
+        private void undoToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            scintilla.Undo();
+        }
+
+        private void redoToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            scintilla.Redo();
+        }
     }
 }
