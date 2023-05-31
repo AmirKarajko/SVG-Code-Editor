@@ -1,9 +1,9 @@
 ﻿using System.ComponentModel;
 using System.Drawing;
 
-namespace SVG_Editor
+namespace SVG_Code_Editor
 {
-    internal class SVGEditorProperties
+    internal class SVGCodeEditorProperties
     {
         [Category("Fill")]
         [Description("Fill color for SVG objects.")]

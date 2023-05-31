@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace SVG_Editor.Forms
+namespace SVG_Code_Editor.Forms
 {
     public partial class AddEllipseForm : Form
     {

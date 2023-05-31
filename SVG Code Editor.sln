@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.3.32825.248
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SVG Editor", "SVG Editor\SVG Editor.csproj", "{5ABA1776-73AC-430F-9FEE-B496037A20A0}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SVG Code Editor", "SVG Code Editor\SVG Code Editor.csproj", "{5ABA1776-73AC-430F-9FEE-B496037A20A0}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

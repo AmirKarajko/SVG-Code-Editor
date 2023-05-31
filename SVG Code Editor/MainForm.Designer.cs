@@ -1,4 +1,4 @@
-﻿namespace SVG_Editor
+﻿namespace SVG_Code_Editor
 {
     partial class MainForm
     {
@@ -305,7 +305,7 @@
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "MainForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "SVG Editor";
+            this.Text = "SVG Code Editor";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.MainForm_FormClosing);
             this.Load += new System.EventHandler(this.MainForm_Load);
             this.splitContainer1.Panel1.ResumeLayout(false);

@@ -4,7 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace SVG_Editor
+namespace SVG_Code_Editor
 {
     internal static class Program
     {

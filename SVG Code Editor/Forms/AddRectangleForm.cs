@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Windows.Forms;
 
-namespace SVG_Editor
+namespace SVG_Code_Editor
 {
     public partial class AddRectangleForm : Form
     {

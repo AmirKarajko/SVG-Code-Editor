@@ -1,4 +1,4 @@
-﻿namespace SVG_Editor.Forms
+﻿namespace SVG_Code_Editor.Forms
 {
     partial class AddEllipseForm
     {
