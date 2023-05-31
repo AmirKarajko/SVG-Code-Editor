@@ -229,6 +229,8 @@
             // addPolygonToolStripMenuItem
             // 
             this.addPolygonToolStripMenuItem.Name = "addPolygonToolStripMenuItem";
+            this.addPolygonToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)(((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Shift) 
+            | System.Windows.Forms.Keys.P)));
             this.addPolygonToolStripMenuItem.Size = new System.Drawing.Size(281, 26);
             this.addPolygonToolStripMenuItem.Text = "Add Polygon";
             this.addPolygonToolStripMenuItem.Click += new System.EventHandler(this.addPolygonToolStripMenuItem_Click);
