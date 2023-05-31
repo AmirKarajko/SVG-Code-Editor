@@ -1,6 +1,6 @@
 ﻿using CefSharp;
 using ScintillaNET;
-using SVG_Editor.Forms;
+using SVG_Code_Editor.Forms;
 using System;
 using System.Drawing;
 using System.Globalization;
@@ -8,13 +8,13 @@ using System.IO;
 using System.Text;
 using System.Windows.Forms;
 
-namespace SVG_Editor
+namespace SVG_Code_Editor
 {
     public partial class MainForm : Form
     {
         private StringBuilder sb;
 
-        private SVGEditorProperties svgEditorProperties;
+        private SVGCodeEditorProperties svgCodeEditorProperties;
 
 
         private AddCircleForm addCircleForm;
@@ -36,8 +36,8 @@ namespace SVG_Editor
             addRectangleForm = new AddRectangleForm(this);
             addTextForm = new AddTextForm(this);
 
-            svgEditorProperties = new SVGEditorProperties();
-            propertyGrid.SelectedObject = svgEditorProperties;
+            svgCodeEditorProperties = new SVGCodeEditorProperties();
+            propertyGrid.SelectedObject = svgCodeEditorProperties;
         }
 
         private void MainForm_FormClosing(object sender, FormClosingEventArgs e)
@@ -75,7 +75,7 @@ namespace SVG_Editor
         private void scintilla_TextChanged(object sender, EventArgs e)
         {
             sb = new StringBuilder();
-            sb.Append($"<svg viewBox=\"{svgEditorProperties.ViewBoxMin.X} {svgEditorProperties.ViewBoxMin.Y} {svgEditorProperties.ViewBoxSize.Width} {svgEditorProperties.ViewBoxSize.Height}\"");
+            sb.Append($"<svg viewBox=\"{svgCodeEditorProperties.ViewBoxMin.X} {svgCodeEditorProperties.ViewBoxMin.Y} {svgCodeEditorProperties.ViewBoxSize.Width} {svgCodeEditorProperties.ViewBoxSize.Height}\"");
             sb.Append($" xmlns=\"http://www.w3.org/2000/svg\">{Environment.NewLine}");
 
             chromiumWebBrowser.LoadHtml(sb.ToString() + scintilla.Text + $"{Environment.NewLine}</svg>");
@@ -124,15 +124,15 @@ namespace SVG_Editor
             string cy = Properties.Settings.Default.CircleCY.ToString(numberFormatInfo);
             string r = Properties.Settings.Default.CircleR.ToString(numberFormatInfo);
 
-            string fillColor = ColorTranslator.ToHtml(svgEditorProperties.FillColor);
-            string strokeColor = ColorTranslator.ToHtml(svgEditorProperties.StrokeColor);
+            string fillColor = ColorTranslator.ToHtml(svgCodeEditorProperties.FillColor);
+            string strokeColor = ColorTranslator.ToHtml(svgCodeEditorProperties.StrokeColor);
 
             string strokeWidth = Properties.Settings.Default.StrokeWidth.ToString(numberFormatInfo);
 
             string fillOpacity = Properties.Settings.Default.FillOpacity.ToString(numberFormatInfo);
             string strokeOpacity = Properties.Settings.Default.StrokeOpacity.ToString(numberFormatInfo);
 
-            scintilla.InsertText(scintilla.CurrentPosition, $"<circle cx=\"{cx}\" cy=\"{cy}\" r=\"{r}\" " + (svgEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\" " : "fill=\"none\" ") + (svgEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" stroke-opacity=\"{strokeOpacity}\" " : "") + $"/>{Environment.NewLine}");
+            scintilla.InsertText(scintilla.CurrentPosition, $"<circle cx=\"{cx}\" cy=\"{cy}\" r=\"{r}\" " + (svgCodeEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\" " : "fill=\"none\" ") + (svgCodeEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" stroke-opacity=\"{strokeOpacity}\" " : "") + $"/>{Environment.NewLine}");
         }
 
         private void addLineToolStripMenuItem_Click(object sender, EventArgs e)
@@ -159,13 +159,13 @@ namespace SVG_Editor
             string x2 = Properties.Settings.Default.LineX2.ToString(numberFormatInfo);
             string y2 = Properties.Settings.Default.LineY2.ToString(numberFormatInfo);
 
-            string strokeColor = ColorTranslator.ToHtml(svgEditorProperties.StrokeColor);
+            string strokeColor = ColorTranslator.ToHtml(svgCodeEditorProperties.StrokeColor);
 
             string strokeWidth = Properties.Settings.Default.StrokeWidth.ToString(numberFormatInfo);
 
             string strokeOpacity = Properties.Settings.Default.StrokeOpacity.ToString(numberFormatInfo);
 
-            scintilla.InsertText(scintilla.CurrentPosition, $"<line x1=\"{x1}\" y1=\"{y1}\" x2=\"{x2}\" y2=\"{y2}\" " + (svgEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" stroke-opacity=\"{strokeOpacity}\" " : "") + $"/>{Environment.NewLine}");
+            scintilla.InsertText(scintilla.CurrentPosition, $"<line x1=\"{x1}\" y1=\"{y1}\" x2=\"{x2}\" y2=\"{y2}\" " + (svgCodeEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" stroke-opacity=\"{strokeOpacity}\" " : "") + $"/>{Environment.NewLine}");
         }
 
         private void addPolygonToolStripMenuItem_Click(object sender, EventArgs e)
@@ -196,15 +196,15 @@ namespace SVG_Editor
             string x4 = Properties.Settings.Default.PolygonPointX4.ToString(numberFormatInfo);
             string y4 = Properties.Settings.Default.PolygonPointY4.ToString(numberFormatInfo);
 
-            string fillColor = ColorTranslator.ToHtml(svgEditorProperties.FillColor);
-            string strokeColor = ColorTranslator.ToHtml(svgEditorProperties.StrokeColor);
+            string fillColor = ColorTranslator.ToHtml(svgCodeEditorProperties.FillColor);
+            string strokeColor = ColorTranslator.ToHtml(svgCodeEditorProperties.StrokeColor);
 
             string strokeWidth = Properties.Settings.Default.StrokeWidth.ToString(numberFormatInfo);
 
             string fillOpacity = Properties.Settings.Default.FillOpacity.ToString(numberFormatInfo);
             string strokeOpacity = Properties.Settings.Default.StrokeOpacity.ToString(numberFormatInfo);
 
-            scintilla.InsertText(scintilla.CurrentPosition, $"<polygon points=\"{x1},{y1} {x2},{y2} {x3},{y3} {x4},{y4}\" " + (svgEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\" " : "fill=\"none\" ") + (svgEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-opacity=\"{strokeOpacity}\" stroke-width=\"{strokeWidth}\" " : "")  + $"/>{Environment.NewLine}");
+            scintilla.InsertText(scintilla.CurrentPosition, $"<polygon points=\"{x1},{y1} {x2},{y2} {x3},{y3} {x4},{y4}\" " + (svgCodeEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\" " : "fill=\"none\" ") + (svgCodeEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-opacity=\"{strokeOpacity}\" stroke-width=\"{strokeWidth}\" " : "")  + $"/>{Environment.NewLine}");
         }
 
         private void addRectangleToolStripMenuItem_Click(object sender, EventArgs e)
@@ -233,15 +233,15 @@ namespace SVG_Editor
             string rx = Properties.Settings.Default.RectangleRX.ToString(numberFormatInfo);
             string ry = Properties.Settings.Default.RectangleRY.ToString(numberFormatInfo);
 
-            string fillColor = ColorTranslator.ToHtml(svgEditorProperties.FillColor);
-            string strokeColor = ColorTranslator.ToHtml(svgEditorProperties.StrokeColor);
+            string fillColor = ColorTranslator.ToHtml(svgCodeEditorProperties.FillColor);
+            string strokeColor = ColorTranslator.ToHtml(svgCodeEditorProperties.StrokeColor);
 
             string strokeWidth = Properties.Settings.Default.StrokeWidth.ToString(numberFormatInfo);
 
             string fillOpacity = Properties.Settings.Default.FillOpacity.ToString(numberFormatInfo);
             string strokeOpacity = Properties.Settings.Default.StrokeOpacity.ToString(numberFormatInfo);
 
-            scintilla.InsertText(scintilla.CurrentPosition, $"<rect x=\"{x}\" y=\"{y}\" width=\"{width}\" height=\"{height}\" rx=\"{rx}\" ry=\"{ry}\" " + (svgEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\" " : "fill=\"none\" ") + (svgEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" stroke-opacity=\"{strokeOpacity}\" " : "") + $"/>{Environment.NewLine}");
+            scintilla.InsertText(scintilla.CurrentPosition, $"<rect x=\"{x}\" y=\"{y}\" width=\"{width}\" height=\"{height}\" rx=\"{rx}\" ry=\"{ry}\" " + (svgCodeEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\" " : "fill=\"none\" ") + (svgCodeEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" stroke-opacity=\"{strokeOpacity}\" " : "") + $"/>{Environment.NewLine}");
         }
 
         private void addTextToolStripMenuItem_Click(object sender, EventArgs e)
@@ -267,11 +267,11 @@ namespace SVG_Editor
             string y = Properties.Settings.Default.TextY.ToString(numberFormatInfo);
             string text = Properties.Settings.Default.Text;
 
-            string fillColor = ColorTranslator.ToHtml(svgEditorProperties.FillColor);
+            string fillColor = ColorTranslator.ToHtml(svgCodeEditorProperties.FillColor);
 
             string fillOpacity = Properties.Settings.Default.FillOpacity.ToString(numberFormatInfo);
 
-            scintilla.InsertText(scintilla.CurrentPosition, $"<text x=\"{x}\" y=\"{y}\" " + (svgEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\" " : "fill=\"none\" ") + $">{text}</text>{Environment.NewLine}");
+            scintilla.InsertText(scintilla.CurrentPosition, $"<text x=\"{x}\" y=\"{y}\" " + (svgCodeEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\" " : "fill=\"none\" ") + $">{text}</text>{Environment.NewLine}");
         }
 
         private void addEllipseToolStripMenuItem_Click(object sender, EventArgs e)
@@ -298,15 +298,15 @@ namespace SVG_Editor
             string rx = Properties.Settings.Default.EllipseRX.ToString(numberFormatInfo);
             string ry = Properties.Settings.Default.EllipseRY.ToString(numberFormatInfo);
 
-            string fillColor = ColorTranslator.ToHtml(svgEditorProperties.FillColor);
-            string strokeColor = ColorTranslator.ToHtml(svgEditorProperties.StrokeColor);
+            string fillColor = ColorTranslator.ToHtml(svgCodeEditorProperties.FillColor);
+            string strokeColor = ColorTranslator.ToHtml(svgCodeEditorProperties.StrokeColor);
 
             string strokeWidth = Properties.Settings.Default.StrokeWidth.ToString(numberFormatInfo);
 
             string fillOpacity = Properties.Settings.Default.FillOpacity.ToString(numberFormatInfo);
             string strokeOpacity = Properties.Settings.Default.StrokeOpacity.ToString(numberFormatInfo);
 
-            scintilla.InsertText(scintilla.CurrentPosition, $"<ellipse cx=\"{cx}\" cy=\"{cy}\" rx=\"{rx}\" ry=\"{ry}\" " + (svgEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\" " : "fill=\"none\" ") + (svgEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" stroke-opacity=\"{strokeOpacity}\" " : "") + $"/>{Environment.NewLine}");
+            scintilla.InsertText(scintilla.CurrentPosition, $"<ellipse cx=\"{cx}\" cy=\"{cy}\" rx=\"{rx}\" ry=\"{ry}\" " + (svgCodeEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\" " : "fill=\"none\" ") + (svgCodeEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" stroke-opacity=\"{strokeOpacity}\" " : "") + $"/>{Environment.NewLine}");
         }
 
         private void saveToolStripMenuItem_Click(object sender, EventArgs e)

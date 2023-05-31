@@ -1,4 +1,4 @@
-﻿namespace SVG_Editor.Properties {
+﻿namespace SVG_Code_Editor.Properties {
     
     
     // This class allows you to handle specific events on the settings class:

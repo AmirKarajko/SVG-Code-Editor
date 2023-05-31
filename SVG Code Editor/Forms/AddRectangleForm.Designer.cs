@@ -1,4 +1,4 @@
-﻿namespace SVG_Editor
+﻿namespace SVG_Code_Editor
 {
     partial class AddRectangleForm
     {

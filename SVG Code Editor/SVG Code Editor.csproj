@@ -9,8 +9,8 @@
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{5ABA1776-73AC-430F-9FEE-B496037A20A0}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>SVG_Editor</RootNamespace>
-    <AssemblyName>SVG Editor</AssemblyName>
+    <RootNamespace>SVG_Code_Editor</RootNamespace>
+    <AssemblyName>SVG Code Editor</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
@@ -126,7 +126,7 @@
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Settings.cs" />
-    <Compile Include="SVGEditorProperties.cs" />
+    <Compile Include="SVGCodeEditorProperties.cs" />
     <EmbeddedResource Include="Forms\AddCircleForm.resx">
       <DependentUpon>AddCircleForm.cs</DependentUpon>
     </EmbeddedResource>
