@@ -211,6 +211,8 @@
             // addEllipseToolStripMenuItem
             // 
             this.addEllipseToolStripMenuItem.Name = "addEllipseToolStripMenuItem";
+            this.addEllipseToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)(((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Shift) 
+            | System.Windows.Forms.Keys.E)));
             this.addEllipseToolStripMenuItem.Size = new System.Drawing.Size(281, 26);
             this.addEllipseToolStripMenuItem.Text = "Add Ellipse";
             this.addEllipseToolStripMenuItem.Click += new System.EventHandler(this.addEllipseToolStripMenuItem_Click);
