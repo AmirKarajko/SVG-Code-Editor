@@ -69,7 +69,7 @@
             this.scintilla.AutoCMaxHeight = 9;
             this.scintilla.Dock = System.Windows.Forms.DockStyle.Fill;
             this.scintilla.Location = new System.Drawing.Point(0, 0);
-            this.scintilla.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.scintilla.Margin = new System.Windows.Forms.Padding(2);
             this.scintilla.Name = "scintilla";
             this.scintilla.Size = new System.Drawing.Size(254, 537);
             this.scintilla.TabIndex = 0;
@@ -79,7 +79,7 @@
             // 
             this.splitContainer1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.splitContainer1.Location = new System.Drawing.Point(0, 24);
-            this.splitContainer1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.splitContainer1.Margin = new System.Windows.Forms.Padding(2);
             this.splitContainer1.Name = "splitContainer1";
             // 
             // splitContainer1.Panel1
@@ -116,7 +116,7 @@
             this.chromiumWebBrowser.ActivateBrowserOnCreation = false;
             this.chromiumWebBrowser.Dock = System.Windows.Forms.DockStyle.Fill;
             this.chromiumWebBrowser.Location = new System.Drawing.Point(0, 0);
-            this.chromiumWebBrowser.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.chromiumWebBrowser.Margin = new System.Windows.Forms.Padding(2);
             this.chromiumWebBrowser.Name = "chromiumWebBrowser";
             this.chromiumWebBrowser.Size = new System.Drawing.Size(165, 537);
             this.chromiumWebBrowser.TabIndex = 0;
@@ -166,6 +166,7 @@
             // 
             // saveToolStripMenuItem
             // 
+            this.saveToolStripMenuItem.Image = global::SVG_Code_Editor.Properties.Resources.save;
             this.saveToolStripMenuItem.Name = "saveToolStripMenuItem";
             this.saveToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.S)));
             this.saveToolStripMenuItem.Size = new System.Drawing.Size(184, 26);
@@ -301,7 +302,7 @@
             this.Controls.Add(this.menuStrip);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MainMenuStrip = this.menuStrip;
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "MainForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "SVG Code Editor";

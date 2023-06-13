@@ -175,6 +175,7 @@
   <ItemGroup>
     <Content Include="Icon.ico" />
     <Content Include="Icons\new_file.png" />
+    <Content Include="Icons\save.png" />
   </ItemGroup>
   <ItemGroup>
     <BootstrapperPackage Include=".NETFramework,Version=v4.8">
