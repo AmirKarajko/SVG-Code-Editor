@@ -176,6 +176,7 @@
     <Content Include="Icon.ico" />
     <Content Include="Icons\close.png" />
     <Content Include="Icons\new_file.png" />
+    <Content Include="Icons\redo.png" />
     <Content Include="Icons\save.png" />
     <Content Include="Icons\undo.png" />
   </ItemGroup>
