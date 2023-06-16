@@ -93,6 +93,12 @@
     <Compile Include="Forms\AddEllipseForm.Designer.cs">
       <DependentUpon>AddEllipseForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\AddImageForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AddImageForm.Designer.cs">
+      <DependentUpon>AddImageForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\AddLineForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -132,6 +138,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\AddEllipseForm.resx">
       <DependentUpon>AddEllipseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AddImageForm.resx">
+      <DependentUpon>AddImageForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\AddLineForm.resx">
       <DependentUpon>AddLineForm.cs</DependentUpon>

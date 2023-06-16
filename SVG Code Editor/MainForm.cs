@@ -19,6 +19,7 @@ namespace SVG_Code_Editor
 
         private AddCircleForm addCircleForm;
         private AddEllipseForm addEllipseForm;
+        private AddImageForm addImageForm;
         private AddLineForm addLineForm;
         private AddPolygonForm addPolygonForm;
         private AddRectangleForm addRectangleForm;
@@ -31,6 +32,7 @@ namespace SVG_Code_Editor
 
             addCircleForm = new AddCircleForm(this);
             addEllipseForm = new AddEllipseForm(this);
+            addImageForm = new AddImageForm(this);
             addLineForm = new AddLineForm(this);
             addPolygonForm = new AddPolygonForm(this);
             addRectangleForm = new AddRectangleForm(this);
@@ -307,6 +309,34 @@ namespace SVG_Code_Editor
             string strokeOpacity = Properties.Settings.Default.StrokeOpacity.ToString(numberFormatInfo);
 
             scintilla.InsertText(scintilla.CurrentPosition, $"<ellipse cx=\"{cx}\" cy=\"{cy}\" rx=\"{rx}\" ry=\"{ry}\" " + (svgCodeEditorProperties.FillEnabled ? $"fill=\"{fillColor}\" fill-opacity=\"{fillOpacity}\" " : "fill=\"none\" ") + (svgCodeEditorProperties.StrokeEnabled ? $"stroke=\"{strokeColor}\" stroke-width=\"{strokeWidth}\" stroke-opacity=\"{strokeOpacity}\" " : "") + $"/>{Environment.NewLine}");
+        }
+
+        private void addImageToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            if (addImageForm.Visible)
+            {
+                addImageForm.Focus();
+            }
+            else
+            {
+                addImageForm.Show(this);
+            }
+        }
+
+        public void AddImage()
+        {
+            NumberFormatInfo numberFormatInfo = new NumberFormatInfo()
+            {
+                NumberDecimalSeparator = "."
+            };
+
+            string x = Properties.Settings.Default.ImageX.ToString(numberFormatInfo);
+            string y = Properties.Settings.Default.ImageY.ToString(numberFormatInfo);
+            string width = Properties.Settings.Default.ImageWidth.ToString(numberFormatInfo);
+            string height = Properties.Settings.Default.ImageHeight.ToString(numberFormatInfo);
+            string href = Properties.Settings.Default.ImageHref.ToString(numberFormatInfo);
+
+            scintilla.InsertText(scintilla.CurrentPosition, $"<image x=\"{x}\" y=\"{y}\" width=\"{width}\" height=\"{height}\" href=\"{href}\" />");
         }
 
         private void saveToolStripMenuItem_Click(object sender, EventArgs e)
