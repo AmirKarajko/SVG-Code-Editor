@@ -43,6 +43,7 @@
             this.addToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addCircleToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addEllipseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addImageToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addLineToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addPolygonToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addRectangleToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -192,6 +193,7 @@
             this.addToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.addCircleToolStripMenuItem,
             this.addEllipseToolStripMenuItem,
+            this.addImageToolStripMenuItem,
             this.addLineToolStripMenuItem,
             this.addPolygonToolStripMenuItem,
             this.addRectangleToolStripMenuItem,
@@ -217,6 +219,15 @@
             this.addEllipseToolStripMenuItem.Size = new System.Drawing.Size(224, 22);
             this.addEllipseToolStripMenuItem.Text = "Add Ellipse";
             this.addEllipseToolStripMenuItem.Click += new System.EventHandler(this.addEllipseToolStripMenuItem_Click);
+            // 
+            // addImageToolStripMenuItem
+            // 
+            this.addImageToolStripMenuItem.Name = "addImageToolStripMenuItem";
+            this.addImageToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)(((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Shift) 
+            | System.Windows.Forms.Keys.I)));
+            this.addImageToolStripMenuItem.Size = new System.Drawing.Size(224, 22);
+            this.addImageToolStripMenuItem.Text = "Add Image";
+            this.addImageToolStripMenuItem.Click += new System.EventHandler(this.addImageToolStripMenuItem_Click);
             // 
             // addLineToolStripMenuItem
             // 
@@ -293,7 +304,7 @@
             // 
             this.aboutToolStripMenuItem.Image = global::SVG_Code_Editor.Properties.Resources.info_circle;
             this.aboutToolStripMenuItem.Name = "aboutToolStripMenuItem";
-            this.aboutToolStripMenuItem.Size = new System.Drawing.Size(184, 26);
+            this.aboutToolStripMenuItem.Size = new System.Drawing.Size(107, 22);
             this.aboutToolStripMenuItem.Text = "About";
             this.aboutToolStripMenuItem.Click += new System.EventHandler(this.aboutToolStripMenuItem_Click);
             // 
@@ -353,6 +364,7 @@
         private System.Windows.Forms.ToolStripMenuItem editToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem undoToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem redoToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addImageToolStripMenuItem;
     }
 }
 

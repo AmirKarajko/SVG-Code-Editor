@@ -466,5 +466,65 @@ namespace SVG_Code_Editor.Properties {
                 this["PolygonPointY4"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal ImageX {
+            get {
+                return ((decimal)(this["ImageX"]));
+            }
+            set {
+                this["ImageX"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal ImageY {
+            get {
+                return ((decimal)(this["ImageY"]));
+            }
+            set {
+                this["ImageY"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal ImageWidth {
+            get {
+                return ((decimal)(this["ImageWidth"]));
+            }
+            set {
+                this["ImageWidth"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public decimal ImageHeight {
+            get {
+                return ((decimal)(this["ImageHeight"]));
+            }
+            set {
+                this["ImageHeight"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        public string ImageHref {
+            get {
+                return ((string)(this["ImageHref"]));
+            }
+            set {
+                this["ImageHref"] = value;
+            }
+        }
     }
 }
